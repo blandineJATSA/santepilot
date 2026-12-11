@@ -53,3 +53,20 @@ Même avec des données fictives, le projet applique les règles d'un vrai trait
 - identifiants **pseudonymisés** dès la génération ; année de naissance seule, pas de date complète ;
 - **masquage** de la colonne `beneficiaire_id` dans gold pour les rôles hors inspection (masque de colonne Unity Catalog) ;
 - aucun secret dans le dépôt : jeton Databricks dans un fichier `.env` ignoré par Git et dans les secrets GitHub.
+
+## 6. Mise en place Databricks
+
+| Élément | Valeur |
+|---|---|
+| Offre | Databricks Free Edition (serverless, sans carte bancaire) |
+| SQL warehouse | Serverless Starter Warehouse (taille 2XS), préexistant |
+| Catalogue | `santepilot` |
+| Schémas | `bronze`, `silver`, `gold` |
+| Volume de dépôt | `santepilot.bronze.landing` → `/Volumes/santepilot/bronze/landing/` |
+
+Le script de création est versionné dans `infra/databricks/00_setup_unity_catalog.sql`.
+Il est idempotent : on peut le relancer sans effet de bord.
+
+Convention de nommage des tables : `santepilot.<couche>.<table>`, par exemple
+`santepilot.silver.prestations`.
+
