@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 data/raw/*
+data/*
 !data/raw/.gitkeep
 target/
 dbt_packages/
