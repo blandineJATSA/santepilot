@@ -1,0 +1,15 @@
+care_family;poste
+GP_VISIT;soins_courants
+SPECIALIST_VISIT;soins_courants
+PARAMEDICAL;soins_courants
+LAB;soins_courants
+IMAGING;soins_courants
+MEDICAL_DEVICE;soins_courants
+TRANSPORT;soins_courants
+PHARMACY;pharmacie
+HOSPITAL;hospitalisation
+DENTAL_CARE;dentaire
+DENTAL_PROSTHESIS;dentaire
+ORTHODONTICS;dentaire
+OPTICAL;optique
+HEARING;audio
