@@ -17,3 +17,32 @@
 - La Free Edition autorise la création d'un catalogue dédié : catalogue `santepilot` créé, avec les schémas `bronze`, `silver`, `gold` et le volume `landing`.
 - Script versionné dans `infra/databricks/`.
 - Prochaine étape : phase 2, générateur de données.
+
+Décembre 2026 — Open DAMIR : colonnes FLT_ à privilégier, mais écart inexpliqué de 11 170 € sur l'échantillon (enquête en cours). FLT_DEP_MNT non alimenté pour la LPP, à recalculer.
+
+## 2026-12-11/12 — Exploration d'Open DAMIR (notebook 00)
+
+**Objectif** : comprendre la structure d'Open DAMIR (mars 2025) avant tout calcul.
+
+**Réalisé**
+- Lecture d'un échantillon de 1 000 lignes (fichier de 5,8 Go, 57 colonnes).
+- Lecture du descriptif officiel : variables (onglet `OPEN DAMIR`) et codes (onglet `MOD OPEN DAMIR`).
+- Fonction `lire_modalites` : transforme l'onglet des codes en table `variable | code | libelle`.
+
+**Décisions**
+- Montants : colonnes préfiltrées `FLT_` uniquement (les colonnes `PRS_` comptent
+  certaines dépenses plusieurs fois).
+- Périmètre : `TOP_PS5_TRG = 1` et `ASU_NAT = 10` (97,8 % de la dépense conservée).
+- Dépassement LPP (optique, audio, dentaire) recalculé : payé − base de remboursement.
+
+**Problèmes rencontrés**
+- Écart de 11 170 € entre `FLT_PAI_MNT` et `PRS_PAI_MNT` filtré sur le type 0.
+  Résolu par décomposition par `PRS_REM_TYP` : l'écart vient des lignes de type 99.
+- `FileNotFoundError` : chemin relatif incorrect, corrigé avec la variable `RACINE`.
+
+**Ce que j'ai appris**
+- Lire la documentation avant de calculer.
+- Réconcilier deux totaux en les découpant par une dimension.
+- En données agrégées, mesurer les pertes en montant et non en lignes.
+
+**Prochaine étape** : notebook 01, regroupement des 1 570 natures de prestation en postes de soins.
