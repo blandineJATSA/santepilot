@@ -232,3 +232,27 @@ Autres tables silver : `contrats`, `entreprises`, `beneficiaires`, `cotisations`
 | `bench_marche_poste_mois` | Un poste × un mois | Dépense nationale Open DAMIR, base 100 |
 | `alertes_fraude` | Une alerte | Type, niveau (professionnel, bénéficiaire, contrat), montant à risque |
 | `dq_suivi_delegataires` | Un fichier reçu | Délai, complétude, contrôles passés ou échoués |
+
+
+
+
+## Source réelle : Open DAMIR (Assurance Maladie)
+
+- **Contenu** : remboursements de soins tous régimes, agrégés, un fichier par mois.
+- **Mois utilisé** : mars 2025 (`A202503.csv`, 5,8 Go, non versionné).
+- **Format** : CSV, séparateur `;`, encodage latin-1.
+- **Documentation** : descriptif officiel des variables (fichier Excel fourni avec les données).
+
+| Colonne | Signification | Usage dans SantéPilot |
+|---|---|---|
+| `FLT_PAI_MNT` | Dépense (honoraires payés) | Coût total des soins |
+| `FLT_REM_MNT` | Remboursement Assurance Maladie (part légale) | Part RO |
+| `FLT_DEP_MNT` | Dépassement d'honoraires (médecins uniquement) | Dépassements |
+| `PRS_REM_BSE` | Base de remboursement | BRSS |
+| `FLT_ACT_QTE` | Nombre d'actes | Volumes |
+| `PRS_NAT` | Nature de prestation (1 570 codes) | Regroupement en postes de soins |
+| `AGE_BEN_SNDS` | Tranche d'âge (99 = inconnu) | Analyse par âge |
+| `BEN_SEX_COD` | Sexe (1 = homme, 2 = femme) | Analyse par sexe |
+
+**Filtres appliqués** : `TOP_PS5_TRG = 1`, `ASU_NAT = 10`.
+**Détail des choix** : `notebooks/00_exploration_open_damir.ipynb`.
