@@ -3,9 +3,13 @@ __pycache__/
 *.pyc
 .venv/
 data/raw/*
+data/open_damir/*
 data/*
 !data/raw/.gitkeep
 target/
 dbt_packages/
 logs/
 .DS_Store
+data/orsalis/
+data/delegataires/
+data/verite_terrain/
