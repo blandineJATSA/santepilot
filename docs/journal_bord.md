@@ -46,3 +46,17 @@ Décembre 2026 — Open DAMIR : colonnes FLT_ à privilégier, mais écart inexp
 - En données agrégées, mesurer les pertes en montant et non en lignes.
 
 **Prochaine étape** : notebook 01, regroupement des 1 570 natures de prestation en postes de soins.
+
+## 2026-12-12 — Générateur de données (phase 2)
+
+**Réalisé** : générateur calibré sur Open DAMIR, 3 formats de délégataires, 9 types d'anomalies
+avec vérité terrain, 8 tests pytest.
+
+**Problème rencontré** : première génération à 177 € par bénéficiaire et par an
+(attendu ~2 000 €). Cause : nombre d'actes par an deviné au lieu d'être calculé
+(une unité Open DAMIR = une boîte de médicament, par exemple).
+Correction : volume calibré sur Open DAMIR, l'âge ne donne plus qu'un indice relatif.
+
+**Ce que j'ai appris** : une hypothèse qu'on peut calculer ne doit pas être devinée ;
+le contrôle de vraisemblance détecte ce que les tests ne voient pas
+(les tests passaient tous).
