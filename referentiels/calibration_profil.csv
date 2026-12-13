@@ -1,0 +1,177 @@
+﻿tranche_age;sexe;poste;sous_poste;quantite
+0;1;Aides auditives;Aides auditives;1455
+0;1;Dentaire;Dentaire;759921
+0;1;Hospitalisation;Séjours;122754
+0;1;Optique;Optique;391327
+0;1;Soins courants;Analyses;357707
+0;1;Soins courants;Auxiliaires médicaux;3141035
+0;1;Soins courants;Honoraires médicaux;2623406
+0;1;Soins courants;Imagerie;1082495
+0;1;Soins courants;Matériel médical;612540
+0;1;Soins courants;Pharmacie;16121268
+0;1;Soins courants;Transport;176913
+0;2;Aides auditives;Aides auditives;1168
+0;2;Dentaire;Dentaire;776437
+0;2;Hospitalisation;Séjours;107513
+0;2;Optique;Optique;503593
+0;2;Soins courants;Analyses;471402
+0;2;Soins courants;Auxiliaires médicaux;2766104
+0;2;Soins courants;Honoraires médicaux;2668700
+0;2;Soins courants;Imagerie;1132810
+0;2;Soins courants;Matériel médical;538465
+0;2;Soins courants;Pharmacie;16674722
+0;2;Soins courants;Transport;99317
+20;1;Aides auditives;Aides auditives;609
+20;1;Dentaire;Dentaire;412664
+20;1;Hospitalisation;Séjours;90367
+20;1;Optique;Optique;152224
+20;1;Soins courants;Analyses;329801
+20;1;Soins courants;Auxiliaires médicaux;1729581
+20;1;Soins courants;Honoraires médicaux;1050102
+20;1;Soins courants;Imagerie;717869
+20;1;Soins courants;Matériel médical;312366
+20;1;Soins courants;Pharmacie;6558268
+20;1;Soins courants;Transport;42280
+20;2;Aides auditives;Aides auditives;835
+20;2;Dentaire;Dentaire;491374
+20;2;Hospitalisation;Séjours;76742
+20;2;Optique;Optique;280198
+20;2;Soins courants;Analyses;982265
+20;2;Soins courants;Auxiliaires médicaux;1931885
+20;2;Soins courants;Honoraires médicaux;1957252
+20;2;Soins courants;Imagerie;1186751
+20;2;Soins courants;Matériel médical;440647
+20;2;Soins courants;Pharmacie;12387379
+20;2;Soins courants;Transport;42656
+30;1;Aides auditives;Aides auditives;1304
+30;1;Dentaire;Dentaire;529075
+30;1;Hospitalisation;Séjours;130832
+30;1;Optique;Optique;157803
+30;1;Soins courants;Analyses;452371
+30;1;Soins courants;Auxiliaires médicaux;2242584
+30;1;Soins courants;Honoraires médicaux;1225661
+30;1;Soins courants;Imagerie;943838
+30;1;Soins courants;Matériel médical;418508
+30;1;Soins courants;Pharmacie;9656761
+30;1;Soins courants;Transport;60281
+30;2;Aides auditives;Aides auditives;1793
+30;2;Dentaire;Dentaire;627026
+30;2;Hospitalisation;Séjours;102688
+30;2;Optique;Optique;276174
+30;2;Soins courants;Analyses;1290737
+30;2;Soins courants;Auxiliaires médicaux;2914066
+30;2;Soins courants;Honoraires médicaux;2287801
+30;2;Soins courants;Imagerie;1702886
+30;2;Soins courants;Matériel médical;639941
+30;2;Soins courants;Pharmacie;16217544
+30;2;Soins courants;Transport;79217
+40;1;Aides auditives;Aides auditives;3420
+40;1;Dentaire;Dentaire;579429
+40;1;Hospitalisation;Séjours;172879
+40;1;Optique;Optique;249886
+40;1;Soins courants;Analyses;557647
+40;1;Soins courants;Auxiliaires médicaux;3336359
+40;1;Soins courants;Honoraires médicaux;1471507
+40;1;Soins courants;Imagerie;1370093
+40;1;Soins courants;Matériel médical;620050
+40;1;Soins courants;Pharmacie;14426892
+40;1;Soins courants;Transport;108275
+40;2;Aides auditives;Aides auditives;4762
+40;2;Dentaire;Dentaire;673909
+40;2;Hospitalisation;Séjours;142251
+40;2;Optique;Optique;392825
+40;2;Soins courants;Analyses;978482
+40;2;Soins courants;Auxiliaires médicaux;4306930
+40;2;Soins courants;Honoraires médicaux;2427188
+40;2;Soins courants;Imagerie;2224552
+40;2;Soins courants;Matériel médical;720298
+40;2;Soins courants;Pharmacie;21235019
+40;2;Soins courants;Transport;161954
+50;1;Aides auditives;Aides auditives;11587
+50;1;Dentaire;Dentaire;646472
+50;1;Hospitalisation;Séjours;261825
+50;1;Optique;Optique;318700
+50;1;Soins courants;Analyses;897448
+50;1;Soins courants;Auxiliaires médicaux;6132206
+50;1;Soins courants;Honoraires médicaux;1982564
+50;1;Soins courants;Imagerie;2422689
+50;1;Soins courants;Matériel médical;1045484
+50;1;Soins courants;Pharmacie;24075982
+50;1;Soins courants;Transport;244325
+50;2;Aides auditives;Aides auditives;13140
+50;2;Dentaire;Dentaire;747373
+50;2;Hospitalisation;Séjours;209126
+50;2;Optique;Optique;416138
+50;2;Soins courants;Analyses;1110347
+50;2;Soins courants;Auxiliaires médicaux;7347159
+50;2;Soins courants;Honoraires médicaux;2802516
+50;2;Soins courants;Imagerie;3333935
+50;2;Soins courants;Matériel médical;1097053
+50;2;Soins courants;Pharmacie;30456978
+50;2;Soins courants;Transport;311266
+60;1;Aides auditives;Aides auditives;40818
+60;1;Dentaire;Dentaire;599018
+60;1;Hospitalisation;Séjours;296275
+60;1;Optique;Optique;273767
+60;1;Soins courants;Analyses;1321581
+60;1;Soins courants;Auxiliaires médicaux;9573874
+60;1;Soins courants;Honoraires médicaux;2239137
+60;1;Soins courants;Imagerie;3941634
+60;1;Soins courants;Matériel médical;1495571
+60;1;Soins courants;Pharmacie;33974225
+60;1;Soins courants;Transport;436030
+60;2;Aides auditives;Aides auditives;34050
+60;2;Dentaire;Dentaire;725816
+60;2;Hospitalisation;Séjours;235403
+60;2;Optique;Optique;359076
+60;2;Soins courants;Analyses;1302830
+60;2;Soins courants;Auxiliaires médicaux;10422471
+60;2;Soins courants;Honoraires médicaux;2783988
+60;2;Soins courants;Imagerie;4576433
+60;2;Soins courants;Matériel médical;1457283
+60;2;Soins courants;Pharmacie;38192723
+60;2;Soins courants;Transport;424086
+70;1;Aides auditives;Aides auditives;85503
+70;1;Dentaire;Dentaire;425479
+70;1;Hospitalisation;Séjours;303097
+70;1;Optique;Optique;202778
+70;1;Soins courants;Analyses;1477466
+70;1;Soins courants;Auxiliaires médicaux;12426381
+70;1;Soins courants;Honoraires médicaux;2207825
+70;1;Soins courants;Imagerie;5964616
+70;1;Soins courants;Matériel médical;1753624
+70;1;Soins courants;Pharmacie;43261992
+70;1;Soins courants;Transport;661420
+70;2;Aides auditives;Aides auditives;77796
+70;2;Dentaire;Dentaire;543540
+70;2;Hospitalisation;Séjours;250240
+70;2;Optique;Optique;275463
+70;2;Soins courants;Analyses;1402505
+70;2;Soins courants;Auxiliaires médicaux;15100626
+70;2;Soins courants;Honoraires médicaux;2702953
+70;2;Soins courants;Imagerie;7727105
+70;2;Soins courants;Matériel médical;1770562
+70;2;Soins courants;Pharmacie;49646570
+70;2;Soins courants;Transport;625931
+80;1;Aides auditives;Aides auditives;74779
+80;1;Dentaire;Dentaire;161467
+80;1;Hospitalisation;Séjours;197082
+80;1;Optique;Optique;79674
+80;1;Soins courants;Analyses;826506
+80;1;Soins courants;Auxiliaires médicaux;12153158
+80;1;Soins courants;Honoraires médicaux;1197743
+80;1;Soins courants;Imagerie;9557018
+80;1;Soins courants;Matériel médical;1325487
+80;1;Soins courants;Pharmacie;28321980
+80;1;Soins courants;Transport;515174
+80;2;Aides auditives;Aides auditives;102255
+80;2;Dentaire;Dentaire;231074
+80;2;Hospitalisation;Séjours;253688
+80;2;Optique;Optique;134847
+80;2;Soins courants;Analyses;1042799
+80;2;Soins courants;Auxiliaires médicaux;23129748
+80;2;Soins courants;Honoraires médicaux;1824108
+80;2;Soins courants;Imagerie;21455109
+80;2;Soins courants;Matériel médical;2107606
+80;2;Soins courants;Pharmacie;46845763
+80;2;Soins courants;Transport;682232

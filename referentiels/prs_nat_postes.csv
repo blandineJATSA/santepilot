@@ -1,0 +1,702 @@
+﻿PRS_NAT;libelle;poste;sous_poste;dans_top_95;source
+3313;PHARMACIE 65%;Soins courants;Pharmacie;True;regle
+3311;PHARMACIE 100%;Soins courants;Pharmacie;True;regle
+1110;CONSULTATION MEDECINE GENERALE;Soins courants;Honoraires médicaux;True;regle
+1352;ACTES TECHNIQUES MEDICAUX  (hors IMAGERIE) CCAM;Soins courants;Imagerie;True;regle
+2111;FRAIS D HEBERGEMENT ET ENVIRONNEMENT EN GHS;Hospitalisation;Séjours;True;regle
+3211;ACTES DE BIOLOGIE;Soins courants;Analyses;True;regle
+3111;ACTES EN AMI;Soins courants;Auxiliaires médicaux;True;regle
+1351;ACTE D'IMAGERIE (hors ECHOGRAPHIE) CCAM;Soins courants;Imagerie;True;regle
+1173;FORFAIT PATIENTELE MEDECIN TRAITANT;Soins courants;Honoraires médicaux;True;regle
+2351;FORFAIT TECHNIQUE NORMAL IRMN -SCANNERS;Soins courants;Imagerie;True;regle
+4214;TAXIS;Soins courants;Transport;True;regle
+1324;ACTE D'ECHOGRAPHIE CCAM;Soins courants;Imagerie;True;regle
+3514;MATERIELS ET APPAREILS POUR TRAITEMENTS DIVERS (CHAP. 3);Soins courants;Matériel médical;True;regle
+1103;AVIS PONCTUEL DE CONSULTANT;Soins courants;Honoraires médicaux;True;regle
+1424;TRAITEMENTS D  ORTHODONTIE PRATIQUES PAR LE CHIRURGIEN-DENTISTE (ET ETO POUR LA CRPCEN);Dentaire;Dentaire;True;regle
+3312;PHARMACIE PH4;Soins courants;Pharmacie;True;regle
+3512;AUTRES MATERIELS POUR TRAITEMENTS A DOMICILE (CHAP. 1);Soins courants;Matériel médical;True;regle
+3161;MK-REEDUC AFFECTIONS SUR 2 TERRITOIRES;Soins courants;Auxiliaires médicaux;True;regle
+1321;ACTE DE CHIRURGIE CCAM;Soins courants;Honoraires médicaux;True;regle
+3511;APPAREILS D  ASSISTANCE RESPIRATOIRE,OXYGENOTHERAPIE A DOMICILE;Soins courants;Matériel médical;True;regle
+4212;AMBULANCES AGREEES;Soins courants;Transport;True;regle
+3386;HONO DISP 7 ;Soins courants;Pharmacie;True;regle
+3563;MONTURE ADULTE DE CLASSE B;Optique;Optique;True;regle
+3317; PHARMACIE HOSPITALIERE A 100%;Soins courants;Pharmacie;True;regle
+3519;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERO-CYLINDRIQUE A SPHERE NEGATIVE SIMPLE;Optique;Optique;True;regle
+1451;SOINS DENTAIRES;Dentaire;Dentaire;True;regle
+3520;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERO-CYLINDRIQUE A SPHERE POSITIVE SIMPLE;Optique;Optique;True;regle
+3107;SOINS INFIRMIERS EXTERNALISES (PEC INTERMEDIAIRE);Soins courants;Imagerie;True;regle
+3132;ACTES DES ORTHOPHONISTES;Soins courants;Auxiliaires médicaux;True;regle
+1112;CONSULTATION COTEE CS;Soins courants;Honoraires médicaux;True;regle
+3106;SOINS INFIRMIERS EXTERNALISES (PEC LOURDE);Soins courants;Imagerie;True;regle
+2192;DOTATION POPULATIONNELLE SSR;Hospitalisation;Séjours;True;regle
+1842;INDEMNITES FORFAITAIRES DE DEPLACEMENT DES AUXILIAIRES MEDICAUX ET ASSIMILES;Soins courants;Auxiliaires médicaux;True;regle
+1401;PROTHESE FIXE RAC 0;Dentaire;Dentaire;True;regle
+2113;GROUPE HOMOGENE DE TARIFS;Hospitalisation;Séjours;True;regle
+1453;PROPHYLAXIE BUCCO DENTAIRE CCAM;Dentaire;Dentaire;True;regle
+1412;PROTHESE AMOVIBLE RAC MODERE;Dentaire;Dentaire;True;regle
+4213;VEHICULES SANITAIRES LEGERS (VSL);Soins courants;Transport;True;regle
+1476;PROTHESE FIXE CERAMIQUE, A partir du 01/04/2019 (en date de soins) PROTHESE FIXE CERAMIQUE TARIF LIBRE;Dentaire;Dentaire;True;regle
+3515;ARTICLES DE PANSEMENTS (CHAP. 4);Soins courants;Matériel médical;True;regle
+3366;HONORAIRE DE DISPENSATION MEDICAMENTS SPECIFIQUES;Soins courants;Pharmacie;True;regle
+3522;DIVERS ORTHESES;Soins courants;Matériel médical;True;regle
+3108;SOINS INFIRMIERS EXTERNALISES (PEC LEGERE);Soins courants;Imagerie;True;regle
+3152;MK-REEDUC RACHIS NON OPERE;Soins courants;Auxiliaires médicaux;True;regle
+1848;INDEMNITES FORFAITAIRES DEPLACEMENT INFIRMIERS;Soins courants;Imagerie;True;regle
+2110;FRAIS SEJOUR SSR;Hospitalisation;Séjours;True;regle
+1323;ACTE D'ANESTHESIE CCAM;Soins courants;Honoraires médicaux;True;regle
+2200;DOTATION FILE ACTIVE PSY;Hospitalisation;Séjours;True;regle
+3503;VERRE DE CLASSE B, UNIFOCAL SPHERO-CYLINDRIQUE A SPHERE NEGATIVE SIMPLE;Optique;Optique;True;regle
+3148;MK-REEDUC AFF NEURO MUSC OU RHUM INFLAM;Soins courants;Auxiliaires médicaux;True;regle
+1465;IMPLANTOLOGIE - CCAM;Soins courants;Matériel médical;True;regle
+3588;PROTHESE AUDITIVE PANIER 2 - AVEC RESTE A CHARGE - OREILLE GAUCHE;Aides auditives;Aides auditives;True;regle
+3589;PROTHESE AUDITIVE PANIER 2 - AVEC RESTE A CHARGE - OREILLE DROITE;Aides auditives;Aides auditives;True;regle
+2211;FRAIS DE SEJOUR;Hospitalisation;Séjours;True;regle
+1111;CONSULTATION COTEE C;Soins courants;Honoraires médicaux;True;regle
+1113;CONSULTATION COTEE CNP;Soins courants;Honoraires médicaux;True;regle
+3521;ORTHESES (PETIT APPAREILLAGE) (CHAP. 1);Soins courants;Matériel médical;True;regle
+3551;IMPLANT INTERNE (CHAP. 1, 2 ET 3);Soins courants;Matériel médical;True;regle
+3157;MK-REEDUC DEAMBULATION SUJET AGEE;Soins courants;Auxiliaires médicaux;True;regle
+1417;COURONNE ZIRCONE RAC 0;Dentaire;Dentaire;True;regle
+1353;ACTE D'IMAGERIE CD CCAM;Soins courants;Imagerie;True;regle
+3163;MK-REEDUC MBRE INF NON OPERE SANS REF;Soins courants;Auxiliaires médicaux;True;regle
+3320;PHARMACIE HOSPITALIERE EN SUS DU GHS;Hospitalisation;Séjours;True;regle
+3341;PHARMACIE 15%;Soins courants;Pharmacie;True;regle
+1325;ACTE DE CHIRURGIE CD CCAM;Soins courants;Honoraires médicaux;True;regle
+2132;FORFAIT D HEMODIALYSE EN UNITE DE DIALYSE MEDICALISEE;Hospitalisation;Séjours;True;regle
+3502;VERRE DE CLASSE B, UNIFOCAL SPHERO-CYLINDRIQUE A SPHERE POSITIVE SIMPLE;Optique;Optique;True;regle
+5203;FORFAIT PROTHESE DENTAIRE CONJOINTE;Dentaire;Dentaire;True;regle
+1402;PROTHESE FIXE RAC MODERE;Dentaire;Dentaire;True;regle
+3133;ACTES DES ORTHOPTISTES;Soins courants;Auxiliaires médicaux;True;regle
+3559;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERIQUE SIMPLE;Optique;Optique;True;regle
+3120;SOINS INFIRMIERS EXTERNALISES;Soins courants;Imagerie;True;regle
+1470;ENDODONTIE;Dentaire;Dentaire;True;regle
+2237;TM PJ - PART OC;Hospitalisation;Séjours;True;regle
+1419;PROTHESE AMOVIBLE RAC 0;Dentaire;Dentaire;True;regle
+3545;ORTHOPROTHESES (CHAP 7.);Soins courants;Matériel médical;True;regle
+1418;INLAY CORE RAC 0;Dentaire;Dentaire;True;regle
+3122;ACTES EN AMK;Soins courants;Auxiliaires médicaux;True;regle
+3364;HONORAIRE MEDICAMENT REMBOURSABLE;Soins courants;Pharmacie;True;regle
+3165;MK-REEDUC MBRE SUP NON OPERE SANS REF;Soins courants;Auxiliaires médicaux;True;regle
+2230;PRIX DE JOURNEE REGIME LOCAL;Hospitalisation;Séjours;True;regle
+1454;CONSULTATION CD;Soins courants;Honoraires médicaux;True;regle
+3365;HONORAIRE DISPENSATION EN LIEN AVEC AGE;Soins courants;Pharmacie;True;regle
+1420;PROTHESE AMOVIBLE DE TRANSITION RAC 0;Dentaire;Dentaire;True;regle
+1471;INLAY-ONLAY, A partir du 01/04/2019 (en date de soins) INLAY-ONLAY TARIF LIBRE;Dentaire;Dentaire;True;regle
+1192;TELECONSULTATION GENERALISTE;Soins courants;Honoraires médicaux;True;regle
+3385;HONO DISP 4 ;Soins courants;Pharmacie;True;regle
+1408;COURONNE ZIRCONE RAC MODERE;Dentaire;Dentaire;True;regle
+1210;VISITE MEDECINE GENERALE;Soins courants;Honoraires médicaux;True;regle
+3146;MK-REEDUC AFF RESPIRATOIRES MAX FACIAL ET ORL;Soins courants;Auxiliaires médicaux;True;regle
+3116;MAJORATION POUR ACTE UNIQUE;À classer;À classer;True;regle
+3504;VERRE DE CLASSE B, NEUTRE OU UNIFOCAL SPHERIQUE SIMPLE;Optique;Optique;True;regle
+4232;INTERVENTION DURANT GARDE;À classer;À classer;True;regle
+5201;FORFAIT PROTHESE DENTAIRE ADJOINTE;Dentaire;Dentaire;True;regle
+3390;HONO DISP GC 7 ;Soins courants;Pharmacie;True;regle
+3564;MONTURE ENFANT DE CLASSE B;Optique;Optique;True;regle
+2135;FORFAIT D AUTODIALYSE ASSISTEE;Hospitalisation;Séjours;True;regle
+3508;VERRE DE CLASSE A, MULTIFOCAL OU PROGRESSIF COMPLEXE;Optique;Optique;True;regle
+1041;CONSULT. PSYCHIATRE NEUROLOGUE;À classer;À classer;True;regle
+3381;PREPARATION PHARMACEUTIQUE INDIVIDUALISEE (ALLERGENES);À classer;À classer;True;regle
+1410;INLAY ONLAY RAC MOERE;Dentaire;Dentaire;True;regle
+1126;MAJORATION DE COORDINATION SPECIALISTES;À classer;À classer;True;regle
+3117;MAJORATION DE COORDINATION ET D'ENVIRONNEMENT DE SOIN INFIRMIER;Soins courants;Imagerie;True;regle
+2213;FRAIS DE SEJOUR IME;Hospitalisation;Séjours;True;regle
+2250;FORFAIT JOURNALIER - PART OC;Hospitalisation;Séjours;True;regle
+1927;REMUNERATION CPTS ;À classer;À classer;True;regle
+1416;COURONNE TRANSITOIRE RAC 0;Dentaire;Dentaire;True;regle
+1473;INLAY-CORE, A partir du 01/04/2019 (en date de soins) INLAY-CORE TARIF LIBRE;Dentaire;Dentaire;True;regle
+3561;VEHICULES POUR HANDICAPES PHYSIQUES;À classer;À classer;True;regle
+3586;PROTHESE AUDITIVE PANIER 1 - RESTE A CHARGE ZERO - OREILLE GAUCHE;Aides auditives;Aides auditives;True;regle
+3587;PROTHESE AUDITIVE PANIER 1 - RESTE A CHARGE ZERO - OREILLE DROITE;Aides auditives;Aides auditives;True;regle
+1415;PROTHESE FIXE METALLIQUE RAC 0;Dentaire;Dentaire;True;regle
+2161;FORFAIT MISSION D INTERET GENERAL D AIDE A LA CONTRACTUALISATION;À classer;À classer;True;regle
+2352;FORFAIT TECHNIQUE REDUIT IRMN -SCANNERS;Soins courants;Imagerie;True;regle
+3510;VERRE DE CLASSE A, NEUTRE OU UNIFOCAL SIMPLE;Optique;Optique;True;regle
+3155;MK-REEDUC MBRE INF OPERE SOUS REF;Soins courants;Auxiliaires médicaux;True;regle
+1812;IK MONTAGNE;À classer;À classer;True;regle
+2239;FORFAIT ANNUEL D URGENCE;À classer;À classer;True;regle
+3162;MK-REEDUC MBRE INF OPERE SANS REF;Soins courants;Auxiliaires médicaux;True;regle
+1811;IK PLAINE;À classer;À classer;True;regle
+2169;DOTATION POPULATIONNELLE PSY;Hospitalisation;Séjours;True;regle
+3513;MATERIELS ET APPAREILS DE CONTENTION ET DE MAINTIEN (CHAP. 2);Soins courants;Matériel médical;True;regle
+3384;HONO DISP 2 ;Soins courants;Pharmacie;True;regle
+4231;COMPLEMENT MINIMUM GARANTI;À classer;À classer;True;regle
+3164;MK-REEDUC MBRE SUP OPERE SANS REF;Soins courants;Auxiliaires médicaux;True;regle
+2160;MISSION D'INTERET GENERAL SSR;À classer;À classer;True;regle
+1088;AIDE ASSISTANT MEDICAL ;À classer;À classer;False;regle
+3160;MK-REEDUC MBRE SUP NON OPERE SOUS REF;Soins courants;Auxiliaires médicaux;False;regle
+1214;VISITE LONGUE ET COMPLEXE;À classer;À classer;False;regle
+2152;SUPPLEMENT SURVEILLANCE CONTINUE;À classer;À classer;False;regle
+1354;ACTE TECHNIQUE MEDICAL CD CCAM;Soins courants;Honoraires médicaux;False;regle
+3151;MK-REEDUC ABDO ET PERINEOSPHINCTERIENNE;Soins courants;Auxiliaires médicaux;False;regle
+2148;SUPPLEMENT  JOURNALIER ZONE HAUTE;À classer;À classer;False;regle
+2263;FORFAIT IFAQ;À classer;À classer;False;regle
+3154;MK-REEDUC AFFECTIONS VASCULAIRES;Soins courants;Auxiliaires médicaux;False;regle
+4331;REMBOURSEMENTS DE SOINS A L  ETRANGER (ET1 A ET6 ET ET8 A ET9, ETB ETA, ETH, ETT, ETP, ETX );À classer;À classer;False;regle
+3544;CHAUSSURES ORTHOPEDIQUES (CHAP. 6);À classer;À classer;False;regle
+5204;FORFAIT ORTHODONTIE;Dentaire;Dentaire;False;regle
+3326;PREPARATION MAGISTRALE REMBOURSABLE;À classer;À classer;False;regle
+1224;MD (CRITERES MEDICAUX);À classer;À classer;False;regle
+1101;AVIS PONCTUEL DE CONSULTANT PUPH;Soins courants;Honoraires médicaux;False;regle
+1409;INLAY CORE RAC MODERE;Dentaire;Dentaire;False;regle
+9202;SEANCE DE SUIVI;À classer;À classer;False;regle
+1114;CONSULTATION SPECIFIQUE CARDIOLOGIE;Soins courants;Honoraires médicaux;False;regle
+2153;FORFAIT SOINS INTENSIFS;À classer;À classer;False;regle
+1991;REMUNERATION REGULATION;À classer;À classer;False;regle
+1140;CONSULTATION SPECIFIQUE DE DEPISTAGE;Soins courants;Honoraires médicaux;False;regle
+3223;PRELEVEMENT;À classer;À classer;False;regle
+2151;SUPPLEMENT REANIMATION;À classer;À classer;False;regle
+1046;TELECONSULTATION SPECIALISTE;Soins courants;Honoraires médicaux;False;regle
+3318; PHARMACIE HOSPITALIERE A 65%;Soins courants;Pharmacie;False;regle
+1102;AVIS PONCTUEL DE CONSULTANT PSYCHIATRE;Soins courants;Honoraires médicaux;False;regle
+1195;FOND INNOVATION - PAIEMENT;À classer;À classer;False;regle
+3134;ACTE DE PEDICURE-PODOLOGUE (DIABETIQUE);À classer;À classer;False;regle
+1933;MAJORATION CONSULTATION REGULEE  DE NUIT;Soins courants;Honoraires médicaux;False;regle
+1091;EXAMEN OBLIGATOIRE ENFANT COD;À classer;À classer;False;regle
+3361;GARDE PHARMACIE NUIT;Soins courants;Pharmacie;False;regle
+1090;EXAMEN OBLIGATOIRE ENFANT COH;À classer;À classer;False;regle
+1472;PARODONTOLOGIE;À classer;À classer;False;regle
+1042;CONSULTATION PEDIATRE 0-2 ANS;Soins courants;Honoraires médicaux;False;regle
+3330;ECART INDEMNISABLE RETROCESSION;À classer;À classer;False;regle
+1903;MAJORATION ENFANT GENERALISTE ;À classer;À classer;False;regle
+1404;REPARATION ADJONCTION RAC 0;À classer;À classer;False;regle
+1475;PROTHESE DENTAIRE PROVISOIRE, A partir du 01/04/2019 (en date de soins) COURONNE TRANSITOIRE TARIF LIBRE ;Dentaire;Dentaire;False;regle
+4233;INTERVENTION HORS GARDE;À classer;À classer;False;regle
+3153;MK-REEDUC RACHIS OPERE;Soins courants;Auxiliaires médicaux;False;regle
+3552;IMPLANT MU PAR ELECTRICITE (CHAP. 4);Soins courants;Matériel médical;False;regle
+1107;CONSULTATION TRES COMPLEXE ENFANT;Soins courants;Honoraires médicaux;False;regle
+3501;VERRE DE CLASSE B, UNIFOCAL SPHERO-CYLINDRIQUE A SPHERE NEGATIVE TRES COMPLEXE;Optique;Optique;False;regle
+3352;PREPARATION MAGISTRALE HOSPITALIRE;À classer;À classer;False;regle
+3506;MONTURE ADULTE DE CLASSE A;Optique;Optique;False;regle
+3597;TELESURVEILLANCE COMMUN;À classer;À classer;False;regle
+1121;HONORAIRE DE SURVEILLANCE;À classer;À classer;False;regle
+4215;VEHICULES PERSONNELS;À classer;À classer;False;regle
+1843;INDEMNITES FORFAITAIRES DE DEPLACEMENT MK ORTHOPEDIQUE ET RHUMATOLOGIQUE;À classer;À classer;False;regle
+3336;PHARMACIE SOUS ATU SEJOUR;Hospitalisation;Séjours;False;regle
+1048;CONSULTATION INIT MT ALD;Soins courants;Honoraires médicaux;False;regle
+1191;TELECONSULTATION TOUTES SPECIALITES;Soins courants;Honoraires médicaux;False;regle
+2112;FRAIS DE SEJOUR SUPPLEMENTAIRE AU GHS;Hospitalisation;Séjours;False;regle
+2347;FORFAIT D'ASTREINTE NUIT ET FERIE EN ETABLIS. PRIVE;À classer;À classer;False;regle
+1845;INDEMNITE FORFAITAIRE DEPLACEMENT NEUROLOGIQUE;À classer;À classer;False;regle
+1331;ACTES DE RADIOLOGIE;À classer;À classer;False;regle
+1407;COURONNE TRANSITOIRE RAC MODERE;Dentaire;Dentaire;False;regle
+1043;CONSULTATION PEDIATRE 2-6 ANS;Soins courants;Honoraires médicaux;False;regle
+3518;APPAREIL GENERATEUR D AEROSOL;Soins courants;Matériel médical;False;regle
+2281;FORFAIT PATIENT URGENCE;À classer;À classer;False;regle
+1911;ACTES DES SAGES-FEMMES;À classer;À classer;False;regle
+3159;MK-REEDUC MBRE SUP OPERE SOUS REF;Soins courants;Auxiliaires médicaux;False;regle
+2137;FORFAIT DE DIALYSE PERITONEALE AUTOMATISEE (DPA);Hospitalisation;Séjours;False;regle
+1935;MAJORATION CONSULTATION REGULEE DIMANCHE, JOURS FERIES ET ASSIMILES;Soins courants;Honoraires médicaux;False;regle
+2138;FORFAIT DE DIALYSE PERITONEALE CONTINUE AMBULATOIRE (DPCA);Hospitalisation;Séjours;False;regle
+4361;FACTURATION FEUILLE DE SOINS (POUR INFORMATION);À classer;À classer;False;regle
+2136;FORFAIT D HEMODIALYSE A DOMICILE;Hospitalisation;Séjours;False;regle
+1104;CONSULTATION OBLIGATOIRE ENFANT;Soins courants;Honoraires médicaux;False;regle
+3415;RAPPEL VACCIN ADULTE PHARMACIEN;Soins courants;Pharmacie;False;regle
+1066;FORFAIT REGULATEUR SAS;À classer;À classer;False;regle
+1044;CONSULTATION PEDIATRE 6 ANS ET +;Soins courants;Honoraires médicaux;False;regle
+3125;ACTES DE KINESITHERAPIE OSTEO-ARTICULAIRE;Soins courants;Auxiliaires médicaux;False;regle
+1312;ACTES DE SPECIALITE EN K;À classer;À classer;False;regle
+3156;MK-REEDUC MBRE INF NON OPERE SOUS REF;Soins courants;Auxiliaires médicaux;False;regle
+2159;FORFAIT DE SECURITE DERMATOLOGIQUE;À classer;À classer;False;regle
+2303;SUPPLEMENT TRANSPORT PROVISOIRE SSR;Soins courants;Transport;False;regle
+2253;TARIF JOURNALIER PRESTATIONS;À classer;À classer;False;regle
+3147;MK-REEDUC DEVIATION RACHIS;Soins courants;Auxiliaires médicaux;False;regle
+3517;ALIMENTS DESTINES A DES FINS MEDICALES;À classer;À classer;False;regle
+4370;FORFAIT D'INCITATION FORFAITAIRE A LA NUMERISATION ET A LA TRANSMISSION;À classer;À classer;False;regle
+2252;FORFAIT JOURNALIER DE SORTIE;Hospitalisation;Séjours;False;regle
+1413;REPARATION PROTHESE RAC MODERE;À classer;À classer;False;regle
+1992;PERMANENCE REMUNERATION DE NUIT;À classer;À classer;False;regle
+3542;PROTHESES EXTERNES NON ORTHOPEDIQUES (CHAP. 4);À classer;À classer;False;regle
+3535;LENTILLES OPTIQUES;Optique;Optique;False;regle
+2354;FORFAIT TECHNIQUE TOMOGRAPHIE;À classer;À classer;False;regle
+3577;DELIVRANCE TAG PHIE;À classer;À classer;False;regle
+2264;FORFAIT IFAQ SSR;À classer;À classer;False;regle
+3500;VERRE DE CLASSE B, UNIFOCAL SPHERO-CYLINDRIQUE A SPHERE POSITIVE COMPLEXE;Optique;Optique;False;regle
+3322;MAJORATION POUR ACHAT HORS HEURES OUVRABLES;À classer;À classer;False;regle
+1627;CONTRAT INCITATIF CHIRURGIEN-DENTISTE;Dentaire;Dentaire;False;regle
+2344;FORFAIT DE GARDE NUIT ET FERIE EN ETABLIS. PRIVE;À classer;À classer;False;regle
+2194;PLATEAU TECHNIQUE SPECIALISE;À classer;À classer;False;regle
+3568;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERO-CYLINDRIQUE A SPHERE NEGATIVE TRES COMPLEXE;Optique;Optique;False;regle
+9201;ENTRETIEN EVALUATION;À classer;À classer;False;regle
+1422;TRAITEMENTS D  ORTHODONTIE PRATIQUES PAR LE MEDECIN (ET EOS POUR LA CRPCEN);Dentaire;Dentaire;False;regle
+1455;CONSULTATION SPECIALISTE CD;Soins courants;Honoraires médicaux;False;regle
+1109;CONSULTATION SPECIALISTE MEDECINE GENERALE;Soins courants;Honoraires médicaux;False;regle
+3172;SEANCE PSYCHOMOTRICIEN;À classer;À classer;False;regle
+4141;FORFAIT THERMAL 1;À classer;À classer;False;regle
+1901;MAJORATION PERSONNES AGEES;À classer;À classer;False;regle
+3380;HONO DISP COMP  ;Soins courants;Pharmacie;False;regle
+4219;AUTRES MODES DE TRANSPORT;Soins courants;Transport;False;regle
+3130;PRATIQUE AVANCEE INFIRMIER PAI;Soins courants;Imagerie;False;regle
+1640;FORFAIT AIDE A L'INSTALLATION DU MEDECIN - CAIM;Soins courants;Honoraires médicaux;False;regle
+1168;CONSULTATION PREVENTION SANTE SEXUELLE;Soins courants;Honoraires médicaux;False;regle
+3353;PREPARATION HOSPITALIERE;À classer;À classer;False;regle
+2155;FORFAIT ENVIRONNEMENT HOSPITALIER 1;À classer;À classer;False;regle
+3112;ACTES INFIRMIERS DE SOINS;Soins courants;Imagerie;False;regle
+1125;MAJORATION DE COORDINATION DES GENERALISTES;À classer;À classer;False;regle
+4230;PAIEMENT SORTIE BLANCHE;À classer;À classer;False;regle
+2339;AUTRES FORFAITS DIVERS (Y COMPRIS NUTRITION ENTERALE A DOMICILE);À classer;À classer;False;regle
+1939;MAJORATION SAGE-FEMME;À classer;À classer;False;regle
+1994;PERMANENCE REMUNERATION DIMANCHE ET FERIE;À classer;À classer;False;regle
+3383;HONO DISP 1 ;Soins courants;Pharmacie;False;regle
+2116;SUPPLEMENT NEONATOLOGIE 1;À classer;À classer;False;regle
+2156;FORFAIT ENVIRONNEMENT HOSPITALIER 2;À classer;À classer;False;regle
+3332;VACCIN ROR;À classer;À classer;False;regle
+1201;TELESURVEILLANCE 1;À classer;À classer;False;regle
+9434;ACTE DE DEPISTAGE DU CANCER COLORECTAL;À classer;À classer;False;regle
+1405;REPARATION PROTHESE ADJOINTE SIMPLE RAC 0;À classer;À classer;False;regle
+1194;TELE EXPERTISE DE NIVEAU 2;À classer;À classer;False;regle
+3115;BILAN DE SOINS INFIRMIERS;Soins courants;Imagerie;False;regle
+1202;TELESURVEILLANCE 2;À classer;À classer;False;regle
+2336;FORFAIT POUR CONSULTATION EN CENTRE MEDICO-PSYCHO PEDAGOGIQUE;Soins courants;Honoraires médicaux;False;regle
+3505;MONTURE ENFANT DE CLASSE A;Optique;Optique;False;regle
+3420;REMU PHIE DISPENSATION UNITE;Soins courants;Pharmacie;False;regle
+4111;FORFAIT DE SURVEILLANCE MEDICALE  1ER HANDICAP;À classer;À classer;False;regle
+1154;MAJORATION CONSULTATION SUIVI APRES HOSPITALISATION PATIENTS A FORTE COMORBIDITE;Soins courants;Honoraires médicaux;False;regle
+4144;FORFAIT THERMAL 3 AVEC 9 SEANCES KINESITHERAPIE;Soins courants;Auxiliaires médicaux;False;regle
+1082;FORFAIT CONSULTATION URGENCE 2;Soins courants;Honoraires médicaux;False;regle
+3566;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERIQUE COMPLEXE;Optique;Optique;False;regle
+1993;PERMANENCE REMUNERATION MILIEU DE NUIT;À classer;À classer;False;regle
+3595;PROTHESES AUDITIVES - PILES;Aides auditives;Aides auditives;False;regle
+1083;FORFAIT CONSULTATION URGENCE 3;Soins courants;Honoraires médicaux;False;regle
+3509;VERRE DE CLASSE A, UNIFOCAL COMPLEXE;Optique;Optique;False;regle
+3222;PRELEVEMENT SANGUIN PAR UN DIRECTEUR DE LABORATOIRE;À classer;À classer;False;regle
+1936;MAJORATION VISITE REGULEE  DE NUIT;À classer;À classer;False;regle
+1079;SUPPLEMENT URGENCE IMAGERIE;Soins courants;Imagerie;False;regle
+3131;ACTES DES PEDICURES;À classer;À classer;False;regle
+1108;MAJORATION CONSULTATION TRES COMPLEXE;Soins courants;Honoraires médicaux;False;regle
+3363;GARDE PHARMACIE DIMANCHE;Soins courants;Pharmacie;False;regle
+1100;PROTOCOLE MURAINE - BILAN VISUEL ;À classer;À classer;False;regle
+2147;FORFAIT D'ENTRAINEMENT A L'HEMODIALYSE EN UNITE DE DIALYSE MEDICALISEE;Hospitalisation;Séjours;False;regle
+4237;AVION TRANSPORT SANITAIRE;Soins courants;Transport;False;regle
+2141;FRAIS DE CHAMBRE PARTICULIERE POUR CONVENANCE PERSONNELLE;À classer;À classer;False;regle
+1997;PERMANENCE REMUNERATION SAMEDI APRES MIDI;À classer;À classer;False;regle
+3126;CONTRAT DEMOGRAPHIQUE KINE;Soins courants;Auxiliaires médicaux;False;regle
+2133;DIALYSE TIERCE PERSONNE;Hospitalisation;Séjours;False;regle
+1965;MAJO DIMANCHE / NUIT HORS URGENCE;À classer;À classer;False;regle
+2108;SUPPLEMENT TRANSPORT 2;Soins courants;Transport;False;regle
+3602;SUPPLT CONDITIONNEL OPTIQUE CLS A;Optique;Optique;False;regle
+1059;EXAMEN OBLIGATOIRE ENFANT COK;À classer;À classer;False;regle
+3567;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERO-CYLINDRIQUE A SPHERE NEGATIVE COMPLEXE;Optique;Optique;False;regle
+1169;REMUNERATION POUR CERTIFICAT DE DECES ;À classer;À classer;False;regle
+1982;VACCINATION HPV 1ERE DOSE;À classer;À classer;False;regle
+1071;BIO MEDICALE CLASSE AGE 3;À classer;À classer;False;regle
+2109;SUPPLEMENT TRANSPORT SEANCES;Soins courants;Transport;False;regle
+1400;BRIDGE RAC MODERE;À classer;À classer;False;regle
+1076;CODE TRACEUR SAS;À classer;À classer;False;regle
+4203;SUPPLEMENT TRANSPORT PERSONNE MOBILITE REDUITE;Soins courants;Transport;False;regle
+1941;MAJORATION CONSULTATION REGULEE SAMEDI APRES MIDI;Soins courants;Honoraires médicaux;False;regle
+3329;FORFAIT MEDICAMENT IVG VILLE;À classer;À classer;False;regle
+4143;FORFAIT THERMAL 2EME ORIENTATION;À classer;À classer;False;regle
+1159;renouvellement d'optique;Optique;Optique;False;regle
+3324;ECART MEDICAMENT INDEMNISABLE;À classer;À classer;False;regle
+2331;RADIUMTHERAPIE ET CHIMIOTHERAPIE;À classer;À classer;False;regle
+1918;MAJORATION D'URGENCE;À classer;À classer;False;regle
+2343;FORFAIT POUR GARDE DE NUIT OU SAMEDI APRES MIDI EN ETABLIS. PRIVE;À classer;À classer;False;regle
+2280;FORFAIT IFAQ PSY;À classer;À classer;False;regle
+4142;FORFAIT THERMAL 2 AVEC KINESITEHRAPIE;Soins courants;Auxiliaires médicaux;False;regle
+3562;VERRE DE CLASSE B, UNIFOCAL SPHERO-CYLINDRIQUE A SPHERE NEGATIVE COMPLEXE;Optique;Optique;False;regle
+3149;MK-REEDUC SOINS PALLIATIFS;Soins courants;Auxiliaires médicaux;False;regle
+9802;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+1061;MAJORATION PSY ENFANT;À classer;À classer;False;regle
+3356;PHARMACIE HOSPITALIERE DEROGATOIRE;Soins courants;Pharmacie;False;regle
+3408;REMISE KIT DCC;À classer;À classer;False;regle
+3516;NUTRIMENTS POUR INTOLERANTS AU GLUTEN (CHAP. 3);À classer;À classer;False;regle
+1846;INDEMNITES FORFAITAIRES DE DEPLACEMENT MK PNEUMOLOGIE;À classer;À classer;False;regle
+3354;MEDICAMENT AVEC AUTORISATION D'IMPORTATION;À classer;À classer;False;regle
+1981;FORFAIT IVG HONORAIRES DE VILLE;À classer;À classer;False;regle
+1199;DEMANDE TELEEXPERTISE;À classer;À classer;False;regle
+1132;MAJORATION CONSULTATION ENDOCRINO;Soins courants;Honoraires médicaux;False;regle
+3359;TROD ANGINE PHARMACIEN;Soins courants;Pharmacie;False;regle
+1093;EXAMEN OBLIGATOIRE ENFANT COB;À classer;À classer;False;regle
+1847;INDEMNITES FORFAITAIRES DE DEPLACEMENT DE SORTIE;À classer;À classer;False;regle
+1092;EXAMEN OBLIGATOIRE ENFANT COG;À classer;À classer;False;regle
+1072;SUPP. NUIT MEDECIN URGENTISTE;Soins courants;Honoraires médicaux;False;regle
+3170;SEANCE ERGOTHERAPEUTE;À classer;À classer;False;regle
+1127;MAJORATION DE COORDINATION CARDIOLOGUES;À classer;À classer;False;regle
+1067;SUPPLEMENT URGENCE CCMU 3;À classer;À classer;False;regle
+1070;BIO MEDICALE CLASSE AGE 2;À classer;À classer;False;regle
+3543;PROTHESES OCULAIRES ET FACIALES (CHAP. 5);À classer;À classer;False;regle
+2346;FORFAIT POUR ASTREINTE DE NUIT OU SAMEDI APRES MIDI EN ETABLIS. PRIVE;À classer;À classer;False;regle
+1937;MAJORATION VISITE REGULEE MILIEU DE NUIT;À classer;À classer;False;regle
+1105;CONSULTATION COMPLEXE;Soins courants;Honoraires médicaux;False;regle
+3601;TELESURVEILLANCE DEROGATOIRE;À classer;À classer;False;regle
+3416;PHIE DEPISTAGE INFECTION URINAIRE;À classer;À classer;False;regle
+3389;HONO DISP GC 4 ;Soins courants;Pharmacie;False;regle
+5202;FORFAIT REPARATION PROTHESE ADJOINTE;À classer;À classer;False;regle
+1944;MAJORATION CORRESPONDANT URGENCE;À classer;À classer;False;regle
+3142;TELESOINS ORTHOPHONISTES;Soins courants;Auxiliaires médicaux;False;regle
+1923;EXAMEN DE SUIVI POST NATAL;À classer;À classer;False;regle
+1906;NOUVEAU FORFAIT PEDIATRIQUE;À classer;À classer;False;regle
+1849;INDEMNITE FORFAITAIRE DEPLACEMENT MK PERS. AGEE;À classer;À classer;False;regle
+1098;CONSULTATION CCMU 3;Soins courants;Honoraires médicaux;False;regle
+1084;FORFAIT CONSULTATION URGENCE 4;Soins courants;Honoraires médicaux;False;regle
+3145;MK-REEDUC AMPUTATIONS;Soins courants;Auxiliaires médicaux;False;regle
+3355;MARGE FORFAITAIRE (MEDICAMENTS HOSPITALIERS);À classer;À classer;False;regle
+1069;SUPP. IMAGERIE EN COUPE;Soins courants;Imagerie;False;regle
+1218;VISITE SOINS PALLIATIFS;À classer;À classer;False;regle
+3507;VERRE DE CLASSE A, MULTIFOCAL OU PROGRESSIF TRES COMPLEXE;Optique;Optique;False;regle
+4154;FORFAIT THERMAL 9 SEANCES INDIVIDUELLES;À classer;À classer;False;regle
+1134;MAJORATION PREMIERE CONSULTATION FAMILLE;Soins courants;Auxiliaires médicaux;False;regle
+2269;FORFAIT PATHOLOGIE CHRONIQUE 1;À classer;À classer;False;regle
+1058;EXAMEN OBLIGATOIRE ENFANT COJ;À classer;À classer;False;regle
+3549;PROCESSEUR POUR IMPLANT OSTE-INTEGRE;Soins courants;Matériel médical;False;regle
+3109;Majoration Infirmier Enfant;Soins courants;Imagerie;False;regle
+2168;FORFAIT ENVIRONNEMENT HOSPITALIER 6;À classer;À classer;False;regle
+1211;VISITE COTEE V;À classer;À classer;False;regle
+1106;MAJORATION CONSULTATION COMPLEXE;Soins courants;Honoraires médicaux;False;regle
+2297;FORFAIT PATIENT URGENCE MINORE;À classer;À classer;False;regle
+1913;MAJORATION MILIEU DE NUIT;À classer;À classer;False;regle
+4396;PRIME RESPONSABILITE SPECIALISTE;À classer;À classer;False;regle
+3138;FORFAIT EVALUATION DOMICILE HANDICAP - ORTHOPHONIE;Soins courants;Auxiliaires médicaux;False;regle
+3167;BILAN PSYCHOLOGUE;À classer;À classer;False;regle
+2287;FORFAIT PATIENT URGENCE RL;À classer;À classer;False;regle
+3569;VERRE DE CLASSE B, MULTIFOCAL OU PROGRESSIF SPHERO-CYLINDRIQUE A SPHERE POSITIVE COMPLEXE;Optique;Optique;False;regle
+1995;PERMANENCE REMUNERATION TOTAL;À classer;À classer;False;regle
+1938;MAJORATION VISITE REGULEE DE DIMANCHE, JOURS FERIES ET ASSIMILES;À classer;À classer;False;regle
+2283;PARTICIPATION ASSURE HOSPITALISATION PUBLIQUE (C2S + AME);À classer;À classer;False;regle
+1209;VISITE SPECIALISTE MEDECINE GENERALE;Soins courants;Honoraires médicaux;False;regle
+3168;SEANCE PSYCHOLOGUE;À classer;À classer;False;regle
+3560;VERRE DE CLASSE B, UNIFOCAL SPHERIQUE COMPLEXE;Optique;Optique;False;regle
+2428;ECHO PRE IVG;À classer;À classer;False;regle
+1081;FORFAIT CONSULTATION URGENCE 1;Soins courants;Honoraires médicaux;False;regle
+2342;FORFAIT POUR GARDE DE DEBUT DE NUIT EN ETABLIS. PRIVE;À classer;À classer;False;regle
+2345;FORFAIT POUR ASTREINTE DE DEBUT DE NUIT EN ETABLIS. PRIVE;À classer;À classer;False;regle
+2414;CONSULTATION IVG;Soins courants;Honoraires médicaux;False;regle
+3599;REALISATION TAG EN PHIE;À classer;À classer;False;regle
+3570;OPTIQUE - AUTRE SUPPLEMENT;Optique;Optique;False;regle
+9863;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+3531;OPTIQUE MEDICALE PROPREMENT DIT;Optique;Optique;False;regle
+1039;TELECONSULTATION PEDIATRE 2-6 ANS;Soins courants;Honoraires médicaux;False;regle
+3590;PROTHESES AUDITIVES - ACCESSOIRES;Aides auditives;Aides auditives;False;regle
+3101;FORFAIT STRUCTURE PS AUXILIAIRES;À classer;À classer;False;regle
+3221;PRELEVEMENT;À classer;À classer;False;regle
+3373;PHARMACIE EN SUS DU GMT;Soins courants;Pharmacie;False;regle
+3423;RDV PREVENTION PHARMACIE;Soins courants;Pharmacie;False;regle
+1099;CONSULTATION CCMU 4 ET 5;Soins courants;Honoraires médicaux;False;regle
+1203;RDV PREVENTION MEDECIN SAGE-FEMME;Soins courants;Honoraires médicaux;False;regle
+1040;TELECONSULTATION PEDIATRE 0-2 ANS;Soins courants;Honoraires médicaux;False;regle
+1934;MAJORATION CONSULTATION REGULEE MILIEU DE NUIT;Soins courants;Honoraires médicaux;False;regle
+1477;REPARATION SUR PROTHESE, A partir du 01/04/2019 (en date de soins) REPARATION PROTHESE TARIF LIBRE;À classer;À classer;False;regle
+4112;FORFAIT DE SURVEILLANCE MEDICALE REDUIT  2EME HANDICAP;À classer;À classer;False;regle
+2117;SUPPLEMENT NEONATOLOGIE 2;À classer;À classer;False;regle
+1462;PROTHESE FIXE METALLIQUE, A partir du 01/04/2019 (en date de soins) PROTHESE FIXE METALLIQUE TARIF LIBRE;Dentaire;Dentaire;False;regle
+2193;DOTATION PEDIATRIE;Hospitalisation;Séjours;False;regle
+1460;AVIS PONCTUEL DE CONSULTANT CD;Soins courants;Honoraires médicaux;False;regle
+3565;OPTIQUE - ADAPTATION VERRE DE CLASSE A;Optique;Optique;False;regle
+4379;AVANCE RÉMUNÉRATION SPÉCIFIQUE CENTRES DE SANTÉ ;À classer;À classer;False;regle
+3225;PRELEVEMENT PAR PONCTION VEINEUSE DIRECTE POUR UN MEDECIN BIOLOGISTE;Soins courants;Honoraires médicaux;False;regle
+1844;INDEMNITES FORFAITAIRES DE DEPLACEMENT MK RHUMATISMALE;À classer;À classer;False;regle
+1073;SUPP DIMANCHE/FERIE -URGENTISTE;À classer;À classer;False;regle
+1437;Majoration spécifique PDS Clinique Dentiste;Dentaire;Dentaire;False;regle
+1116;MAJORATION FORFAITAIRE TRANSITOIRE;À classer;À classer;False;regle
+3158;MK-REEDUC BRULURES;Soins courants;Auxiliaires médicaux;False;regle
+3121;ACTES AMC;À classer;À classer;False;regle
+2309;COMPLEMENT FORFAIT URGENCE;À classer;À classer;False;regle
+1226;MD DE NUIT;À classer;À classer;False;regle
+2300;TARIF JOURNALIER MIGRANTS;À classer;À classer;False;regle
+1983;VACCINATION HPV 2EME DOSE;À classer;À classer;False;regle
+2150;VIDEOCAPSULE;À classer;À classer;False;regle
+1952;PARTICIPATION FORFAITAIRE TIERS PAYANT;À classer;À classer;False;regle
+2284;PARTICIPATION ASSURE HOSPITALISATION PUBLIQUE (REGIME LOCAL);À classer;À classer;False;regle
+1361;VIDEOCAPSULE;À classer;À classer;False;regle
+3310;BILAN MEDICATION PARTAGE;À classer;À classer;False;regle
+3136;MAJORATION ENFANT - ORTHOPHONIE;Soins courants;Auxiliaires médicaux;False;regle
+1999;ASTREINTE DE NUIT CORRESPONDANT SAMU;À classer;À classer;False;regle
+2134;FORFAIT D AUTODIALYSE SIMPLE;Hospitalisation;Séjours;False;regle
+1094;EXAMEN OBLIGATOIRE ENFANT COA;À classer;À classer;False;regle
+3584;OPTIQUE - APPAIRAGE NIVEAU 1, 2 OU 3 VERRE DE CLASSE A;Optique;Optique;False;regle
+1153;MAJORATION CONSULTATION POUR INSUFFISANT CARDIAQUE APRES HOSPITALISATION;Soins courants;Honoraires médicaux;False;regle
+2198;DOTATION QUALITE CODAGE;Hospitalisation;Séjours;False;regle
+1074;SUPP NUIT SPE/BIO/IMAGERIE;Soins courants;Imagerie;False;regle
+3572;ECART TIPS INDEMNISABLE;À classer;À classer;False;regle
+3171;BILAN PSYCHOMOTRICIEN;À classer;À classer;False;regle
+1414;SUPPLEMENT PROTHESE METALLIQUE RAC MODERE;À classer;À classer;False;regle
+1920;CONTRAT DEMOGRAPHIQUE SAGE-FEMME;À classer;À classer;False;regle
+1077;SUPPLEMENT URGENCE CCMU 2;À classer;À classer;False;regle
+2179;DOTATION DE TRANSFORMATION PSY;Hospitalisation;Séjours;False;regle
+9203;SEANCE DE SUIVI A DISTANCE;À classer;À classer;False;regle
+1467;CONSULTATION COMPLEXE CD;Soins courants;Honoraires médicaux;False;regle
+1212;VISITE COTEE VS;À classer;À classer;False;regle
+2107;TRANSPORT SEANCE DIALYSE;Hospitalisation;Séjours;False;regle
+3362;GARDE PHARMACIE FERIE;Soins courants;Pharmacie;False;regle
+1047;CONSULTATION PSYCHIATRE RAPIDE SUITE ORIENTATION SAS OU MTT;Soins courants;Honoraires médicaux;False;regle
+2426;CONSULTATION IVG SPECIALISTE;Soins courants;Honoraires médicaux;False;regle
+3308;CODE TRACEUR TELECONSULTATION;Soins courants;Honoraires médicaux;False;regle
+1930;ACTE D INJECTION DU VACCIN COVID19;À classer;À classer;False;regle
+2418;VERIFICATION ECHOGRAPHIQUE;À classer;À classer;False;regle
+3213;FORFAIT PREALABLE BIOLOGIE IVG VILLE;Soins courants;Analyses;False;regle
+1646;AIDE FORFAITAIRE - COSCOM;À classer;À classer;False;regle
+4416;PROTECTION MATERNELLE ET INFANTILE;À classer;À classer;False;regle
+3348;ACCOMP. SUIVI INITIAL;À classer;À classer;False;regle
+2259;SAISIE MANUELLE DES SEJOURS POUR LEQUELS LE FJ EST SUPERIEUR AU TM;Hospitalisation;Séjours;False;regle
+3144;VACATION HORS MEDECINS VACCI COVID19;Soins courants;Honoraires médicaux;False;regle
+1998;ASTREINTE DE JOUR CORRESPONDANT SAMU;À classer;À classer;False;regle
+1523;Permanence Rémunération demi-journée Chirurgien-dentiste;Dentaire;Dentaire;False;regle
+2302;SUPPLEMENT TRANSPORT DEFINITIF SSR;Soins courants;Transport;False;regle
+3421;PHIE EN AAC ET AAP - SEJOUR SSR;Hospitalisation;Séjours;False;regle
+1318;ACTE DE PHONIATRIE PAR MEDECIN;Soins courants;Honoraires médicaux;False;regle
+1080;SUPPLEMENT URGENCE MODE ARRIVEE;À classer;À classer;False;regle
+1943;MAJORATION URGENCE MT;À classer;À classer;False;regle
+2238;FORFAIT D ACCUEIL ET DE TRAITEMENT DES URGENCES;À classer;À classer;False;regle
+1976;FRANCHISE TIERS PAYANT ACTE D'AUXILIAIRE MEDICAUX;À classer;À classer;False;regle
+4153;FORFAIT THERMAL 9 SEANCES COLLECTIVES;À classer;À classer;False;regle
+2143;FF D ENTRAINEMENT A LA DIALYSE PERITONEALE AUTOMATISEE A DOMICILE;Hospitalisation;Séjours;False;regle
+3596;DELIVRANCE DE MASQUE;À classer;À classer;False;regle
+1322;ACTE D'OBSTETRIQUE CCAM;Soins courants;Honoraires médicaux;False;regle
+2240;TARIF JOURNALIER COMPLEMENTAIRE;À classer;À classer;False;regle
+2157;FORFAIT ENVIRONNEMENT HOSPITALIER 3;À classer;À classer;False;regle
+3331;VACCIN ANTI-GRIPPE;À classer;À classer;False;regle
+4413;DISPENSAIRES ANTIVENERIENS;À classer;À classer;False;regle
+2258;FORFAIT DE SOINS JOURNALIER;À classer;À classer;False;regle
+1183;CONTESTATION OPTAM;À classer;À classer;False;regle
+2248;Forfait Innovation HIFU;À classer;À classer;False;regle
+1117;CONSULTATION DES SPECIALISTES COTEE C2;Soins courants;Honoraires médicaux;False;regle
+1215;AVIS PONCTUEL DE CONSULTANT MEDECIN (VISITE);Soins courants;Honoraires médicaux;False;regle
+2286;FORFAIT PATIENT URGENCE RO;À classer;À classer;False;regle
+1990;FORFAIT D'INTERVENTION PAR SORTIE SUR DEMANDE DE LA REGULATION;À classer;À classer;False;regle
+3140;TELESOINS INFIRMIERS;Soins courants;Imagerie;False;regle
+2144;FF D ENTRAINEMENT A LA DIALYSE PERITONEALE CONTINUE AMBULATOIRE A DOMICILE;Hospitalisation;Séjours;False;regle
+1942;MAJORATION VISITE REGULEE SAMEDI APRES MIDI;À classer;À classer;False;regle
+3110;CONTRAT INCITATIF INFIRMIER;Soins courants;Imagerie;False;regle
+3343;PREPARATION MAGISTRALE ALLOPATHIQUE;À classer;À classer;False;regle
+1641;MAJORATION AIDE À L'INSTALLATION DU MEDECIN - CAIM;Soins courants;Honoraires médicaux;False;regle
+4236;AVION EVACUATION SANITAIRE;À classer;À classer;False;regle
+1075;SUP DIMANCHE/FERIE SPE/BIO/IMAGE;À classer;À classer;False;regle
+2391;FORFAIT TECHNIQUE TARIF REDUIT N°2;À classer;À classer;False;regle
+1972;FRANCHISE TIERS PAYANT SUR MEDICAMENT;À classer;À classer;False;regle
+4316;FRAIS EXPERTISE AMIABLE;Soins courants;Auxiliaires médicaux;False;regle
+1179;FORFAIT STRUCT. MEDECIN COMPLEMENT;Soins courants;Honoraires médicaux;False;regle
+3139;CONTRAT INCITATIF ORTHOPHONISTE;Soins courants;Auxiliaires médicaux;False;regle
+3580;OPTIQUE - ADAPTATION VERRE DE CLASSE B;Optique;Optique;False;regle
+1439;BUCCO DENT. CONSULTATION ET RADIO PANORAMIQUE MATERNITE;Soins courants;Auxiliaires médicaux;False;regle
+1228;MD  DE DIMANCHE ET JOUR FERIES;À classer;À classer;False;regle
+3113;ACTES INFIRMIERS DES SAGES-FEMMES (SFI);Soins courants;Imagerie;False;regle
+9803;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+2338;FORFAIT PETIT MATERIEL;Soins courants;Matériel médical;False;regle
+3387;HONO DISP GC 1 ;Soins courants;Pharmacie;False;regle
+1055;SUIVI MRTC;À classer;À classer;False;regle
+3169;BILAN ERGOTHERAPEUTE;À classer;À classer;False;regle
+1951;PARTICIPATION FORFAITAIRE HORS TIERS PAYANT;À classer;À classer;False;regle
+3426;;À classer;À classer;False;regle
+3360;VACCINATION GRIPPE PHARMACIEN;Soins courants;Pharmacie;False;regle
+1049;SUPPL. PEDIATRIQUE URGENCE 2;À classer;À classer;False;regle
+2421;INTERVENTION + ANESTHESIE AMBULATOIRE;À classer;À classer;False;regle
+3305;CONTESTATION QUALITE DE SERVICE PHARMACIE;Soins courants;Pharmacie;False;regle
+5206;FORFAIT ORTHODONTIQUE (C2S HORS PANIER DE SOINS);À classer;À classer;False;regle
+3129;PRATIQUE AVANCEE INFIRMIER MIP;Soins courants;Imagerie;False;regle
+1962;VACATION MEDECIN VACCINATION COVID 19;Soins courants;Honoraires médicaux;False;regle
+2290;FORFAIT JOURNALIER RL PRIVE;Hospitalisation;Séjours;False;regle
+1146;REMUNERATION OBJECTIF MEDECIN COMPLEMENT ET CENTRES DE SANTE;Soins courants;Honoraires médicaux;False;regle
+3405;REMUNERATION LABO TESTS PCR COVID 19;À classer;À classer;False;regle
+4417;AUTRES PARTICIPATIONS FORFAITAIRES NON INDIVIDUALISEES;À classer;À classer;False;regle
+2419;FORFAIT INTERVENTION AMBULATOIRE;À classer;À classer;False;regle
+3411;SANG,PLASMA ET LEURS DERIVES;À classer;À classer;False;regle
+3216;FORFAIT ULTERIEUR BIOLOGIE IVG VILLE;Soins courants;Analyses;False;regle
+1821;ID PARIS LYON MARSEILLE, +100.000 HA, -100.000 HA;À classer;À classer;False;regle
+3102;CONTESTATION FORFAIT STRUCTURE PS AUXILIAIRES ;À classer;À classer;False;regle
+9810;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+4145;FORFAIT THERMAL 72 SEANCES AVEC KINE;Soins courants;Auxiliaires médicaux;False;regle
+1178;FORFAIT STRUCT. MEDECIN;Soins courants;Honoraires médicaux;False;regle
+2392;FORFAIT TECHNIQUE TARIF REDUIT N°3;À classer;À classer;False;regle
+2422;FORFAIT POUR IVG MEDICAMENTEUSE;À classer;À classer;False;regle
+9813;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+3325;MAJORATION PHARMACIE DES ILES;Soins courants;Pharmacie;False;regle
+4353;INDEMNITE POUR PERTE DE SALAIRE (MALADIE, AT);À classer;À classer;False;regle
+4152;FORFAIT THERMAL 18 SEANCES INDIVIDUELLES;À classer;À classer;False;regle
+2298;FORFAIT URGENCE MINORE ALM;À classer;À classer;False;regle
+2299;TARIF JOURNALIER LOCAL;À classer;À classer;False;regle
+3104;TELECONSULTATION LIEU DEDIE;Soins courants;Honoraires médicaux;False;regle
+3128;RETOUR A DOMICILE POST CHIRURGIE ORTHOPEDIQUE;À classer;À classer;False;regle
+9860;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+2167;FORFAIT ENVIRONNEMENT HOSPITALIER 5;À classer;À classer;False;regle
+1054;BILAN MRTC;À classer;À classer;False;regle
+3166;RDV PREVENTION INFIRMIER;Soins courants;Imagerie;False;regle
+1216;AVIS PONCTUEL DE CONSULTANT PSYCHIATRE (VISITE);Soins courants;Honoraires médicaux;False;regle
+4218;Taxi tarif C;Soins courants;Transport;False;regle
+1213;VISITE COTEE VNP;À classer;À classer;False;regle
+2285;PARTICIPATION ASSURE SUR SEJOUR;Hospitalisation;Séjours;False;regle
+1051;SUPPL. PEDIATRIQUE URGENCE 1;À classer;À classer;False;regle
+3367;BILAN MEDICATION SANS CHANGEMENT DE TRAITEMENT;À classer;À classer;False;regle
+1813;IK PIED SKI;À classer;À classer;False;regle
+1945;MAJORATION MEDECIN TRAITANT REGULATION;Soins courants;Honoraires médicaux;False;regle
+1916;REMUNERATION POUR GARDE ETS PRIVES;À classer;À classer;False;regle
+4151;FORFAIT THERMAL 18 SEANCES COLLECTIVES;À classer;À classer;False;regle
+1078;SUPPLEMENT URGENCE BIOLOGIE;Soins courants;Analyses;False;regle
+4224;PRATIQUE DE GEO LOCALISATION PAR DISPOSITIF EMBARQUE;À classer;À classer;False;regle
+1617;REDEVANCE CHEF DE CLINIQUE;À classer;À classer;False;regle
+1452;PROTHESE AMOVIBLE DEFINITIVE RESINE, A partir du 01/04/2019 (en date de soins) PROTHESE AMOVIBLE RESINE TARIF LIBRE ;Dentaire;Dentaire;False;regle
+2337;SEANCE DE DIAGNOSTIC;À classer;À classer;False;regle
+1068;SUPP. AVIS DE SPECIALISTE;Soins courants;Honoraires médicaux;False;regle
+3127;FORFAIT PRISE EN CHARGE AVC;À classer;À classer;False;regle
+1974;FRANCHISE TIERS PAYANT SUR TRANSPORT;Soins courants;Transport;False;regle
+1085;CONSULTATION PROTOCOLE COOPERATIF;Soins courants;Honoraires médicaux;False;regle
+1131;MAJORATION CONSULTATION APPAREILLAGE;Soins courants;Matériel médical;False;regle
+1064;CDE GARANTIE REVENU 1ERE ANNEE;À classer;À classer;False;regle
+1904;MAJORATION ENFANT PEDIATRE;À classer;À classer;False;regle
+1928;REMUNERATION VACCINATION COVID 19;À classer;À classer;False;regle
+4239;BATEAU TRANSPORT SANITAIRE;Soins courants;Transport;False;regle
+2294;DOTATION QUALITE URGENCE;Hospitalisation;Séjours;False;regle
+2415;MEDICAMENTS: MIFEYGINE;À classer;À classer;False;regle
+3349;ACCOMP. SUIVI SUPPL.;À classer;À classer;False;regle
+2145;FORFAIT DE DIALYSE PERITONEALE AUTOMATISE POUR HOSPITALISATION DE 3 A 6 JOURS;Hospitalisation;Séjours;False;regle
+1474;PROTHESE AMOVIBLE DEFINITIVE METALLIQUE, A partir du 01/04/2019 (en date de soins) PROTHESE AMOVIBLE METALLIQUE TARIF LIBRE;Dentaire;Dentaire;False;regle
+2100;FORFAIT ENVIRONNEMENT HOSPITALIER 7;À classer;À classer;False;regle
+2420;FORFAIT INTERVENTION DUREE < OU = 12 H PRIVE MEDIC;À classer;À classer;False;regle
+3358;ACCOMPAGNEMENT CHIMIOTHERAPIE PATIENTS SOUS TRAITEMENTS ANTICANCEREUX AU LONG COURS POUR L'ANNEE INITIALE;À classer;À classer;False;regle
+3404;ENTRETIEN FEMME ENCEINTE;À classer;À classer;False;regle
+1905;NOUVEAU FORFAIT ENFANT;À classer;À classer;False;regle
+3419;REMU PHIE DISPENSATION DOM;Soins courants;Pharmacie;False;regle
+3337;FORFAIT FAUSSE COUCHE VILLE;À classer;À classer;False;regle
+3105;TELECONSULTATION DOMICILE;Soins courants;Honoraires médicaux;False;regle
+3124;FORFAIT TROUBLES NEURO-DEVELOPPEMENT;À classer;À classer;False;regle
+4222;INDEMNITE DE GARDE AMBULANCIERE;À classer;À classer;False;regle
+3382;PRISE EN CHARGE DEROGATOIRE PHARMACIE;Soins courants;Pharmacie;False;regle
+2304;SUPPLEMENT TRANSPORT PERMISSION THERAPEUTIQUE SSR;Soins courants;Transport;False;regle
+2158;FORFAIT ENVIRONNEMENT HOSPITALIER 4;À classer;À classer;False;regle
+3143;TELESOINS ORTHOPTISTES;Soins courants;Auxiliaires médicaux;False;regle
+2146;FORFAIT DE DIALYSE PERITONEALE CONTINUE AMBULATOIRE POUR HOSPITALISATION DE 3 A 6 JOURS;Hospitalisation;Séjours;False;regle
+1963;MAJO URGENCE + DE 75 ANS SAMU/AMB;À classer;À classer;False;regle
+9890;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+1996;PERMANENCE REMUNERATION SAMEDI MATIN;À classer;À classer;False;regle
+3368;ACCOMPAGNEMENT CHIMIOTHERAPIE AUTRES TRAITEMENTS ANTICANCEREUX (PREMIERE ANNEE);À classer;À classer;False;regle
+4113;PRATIQUES MEDICALES COMPLEMENTAIRES COTEES EN K;À classer;À classer;False;regle
+3403;REMUNERATION PHARMACIEN COVID 19;Soins courants;Pharmacie;False;regle
+1406;SUPPLEMENT PROTHESE RESINE RAC 0;À classer;À classer;False;regle
+1975;FRANCHISE HORS TIERS PAYANT ACTE D'AUXILIAIRE MEDICAUX;À classer;À classer;False;regle
+1647;REMUNERATION COMPLEMENTAIRE ACCUEIL DE STAGIAIRE - COSCOM;À classer;À classer;False;regle
+4241;TRAIN TRANSPORT SANITAIRE;Soins courants;Transport;False;regle
+3118;INDEMNISATION VACATION INFIRMIERS ;Soins courants;Imagerie;False;regle
+2411;INTERVENTION IVG;À classer;À classer;False;regle
+1174;TELESURVEILLANCE : MEDECIN TELESURVEILLANT;Soins courants;Honoraires médicaux;False;regle
+1038;;À classer;À classer;False;regle
+6014;COMPLEMENT IJ >PLAFOND   (CRPCEN);À classer;À classer;False;regle
+9818;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+2412;ANESTHESIE GENERALE;À classer;À classer;False;regle
+1403;REPARATION FACETTE PROTHESE AMOVIBLE RAC 0;Dentaire;Dentaire;False;regle
+4210;Taxi tarif A;Soins courants;Transport;False;regle
+1196;FORFAIT INNOVATION SYSTEME DE SANTE;À classer;À classer;False;regle
+2163;SUPPLEMENT JOURNALIER DIALYSE PERITONEALE;Hospitalisation;Séjours;False;regle
+4156;THERMAL-SUITE CANCER DU SEIN;À classer;À classer;False;regle
+3103;TELECONSULTATION LORS D'UN SOIN;Soins courants;Honoraires médicaux;False;regle
+3598;DELIVRANCE AUTOTESTS EN PHIE;À classer;À classer;False;regle
+3123;TELESOINS MK;À classer;À classer;False;regle
+2321;FORFAIT - LONG SEJOUR PERSONNES AGEES;Hospitalisation;Séjours;False;regle
+3585;OPTIQUE ¿ SUPPLEMENT POUR VERRES TEINTES (PLAFONNE);Optique;Optique;False;regle
+2288;FORFAIT INNOVATION ONCOGRAMME;À classer;À classer;False;regle
+1841;INDEMNITES FORFAITAIRES DE DEPLACEMENT;À classer;À classer;False;regle
+2106;TRANSPORT DEFINITIF DIALYSE;Hospitalisation;Séjours;False;regle
+1971;FRANCHISE HORS TIERS PAYANT SUR MEDICAMENT;À classer;À classer;False;regle
+4131;FRAIS DE TRANSPORT - CURES THERMALES;Soins courants;Transport;False;regle
+1135;MAJORATION CONSULTATION ANNUELLE FAMILLE;Soins courants;Auxiliaires médicaux;False;regle
+1227;MD  DE MILIEU NUIT;À classer;À classer;False;regle
+1964;MAJORATION 19H-21H;À classer;À classer;False;regle
+2334;SEANCE D  HEMODIALYSE;Hospitalisation;Séjours;False;regle
+3342;PREPARATION MAGISTRALE ALLOPATHIQUE 15 %;À classer;À classer;False;regle
+1456;VISITE CD;À classer;À classer;False;regle
+1175;PEC EXCEPTIONNELLE DEPASSEMENT HONORAIRE TP;À classer;À classer;False;regle
+3574;DISPOSITIF MEDICAL (PRISE EN CHARGE EXCEPTIONNELLE);À classer;À classer;False;regle
+3424;PRESCRIPTION RENFORCEE REMBOURSABLE;À classer;À classer;False;regle
+1522;MAJORATION ASTREINTE;À classer;À classer;False;regle
+2222;SUPPLEMENT POUR SURVEILLANCE DU MALADE;À classer;À classer;False;regle
+1161;COMPENSATION DE LA PERTE D'ACTIVITE DES PS;À classer;À classer;False;regle
+1050;FORFAIT CONSULTATION URGENCE 0;Soins courants;Honoraires médicaux;False;regle
+9862;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+3550;PROTHESE AUDITIVE SUIVI;Aides auditives;Aides auditives;False;regle
+2416;MEDICAMENTS: PROSTAGLANDINES;À classer;À classer;False;regle
+3591;PRISE EN CHARGE DEROGATOIRE LPP;À classer;À classer;False;regle
+2289;FORFAIT INNOVATION SUNRISE;À classer;À classer;False;regle
+3414;AUTRES PRODUITS D  ORIGINE HUMAINE;À classer;À classer;False;regle
+3137;FORFAIT POST HOSPITALISATION - ORTHOPHONIE;Soins courants;Auxiliaires médicaux;False;regle
+3594;PEC EXCEPTIONNELLE DEPASSEMENT LPP TP;À classer;À classer;False;regle
+1056;TELECONSULTATION GENERALISTE IVG;Soins courants;Honoraires médicaux;False;regle
+3417;ROSP PHIE BON USAGE PDT SANTE;À classer;À classer;False;regle
+1910;Plan personnalisé de santé;À classer;À classer;False;regle
+3350;BILAN MEDICATION AVEC CHANGEMENT DE TRAITEMENT;À classer;À classer;False;regle
+2231;FORFAIT PHARMACEUTIQUE;À classer;À classer;False;regle
+4220;Taxi tarif D;Soins courants;Transport;False;regle
+4229;Taxi tarif F;Soins courants;Transport;False;regle
+2212;MAJORATION PMSI;À classer;À classer;False;regle
+3575;COMPLEMENT AT 150% LPP;À classer;À classer;False;regle
+3339;FORFAIT FAUSSE COUCHE ETABLISSEMENT AVEC ECHOGRAPHIE;Soins courants;Imagerie;False;regle
+9865;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+9843;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+9209;;À classer;À classer;False;regle
+1060;MAJORATION GYNECO MEDICALE;À classer;À classer;False;regle
+1457;VISITE SPECIALISTE CD;À classer;À classer;False;regle
+1062;CDE CONGE PARENTAL;À classer;À classer;False;regle
+9210;FORMATION DEPISTAGE SCOLAIRE;À classer;À classer;False;regle
+2164;ADMINISTRATION DE PRODUITS ET PRESTATIONS EN ENVIRONNEMENT HOSPITALIER;À classer;À classer;False;regle
+3370;ACCOMPAGNEMENT CHIMIOTHERAPIE SOUS TRAITEMENTS ANTICANCEREUX AU LONG COURS;À classer;À classer;False;regle
+9208;DEPISTAGE SCOLAIRE ENFANT;À classer;À classer;False;regle
+1086;TELESOINS SF;À classer;À classer;False;regle
+4217;Taxi tarif B;Soins courants;Transport;False;regle
+1118;CONSULTATION DES PSYCHIATRES COTEE C2,5;Soins courants;Honoraires médicaux;False;regle
+3135;FORFAIT EVALUATION DOMICILE HANDICAP;À classer;À classer;False;regle
+1170;PEC EXCEPTIONNELLE DÉPASSEMENT HONORAIRE;À classer;À classer;False;regle
+1929;ACTE DE VACCINATION COVID 19;À classer;À classer;False;regle
+3413;LAIT HUMAIN;À classer;À classer;False;regle
+1912;HONORAIRES NON VENTILABLES INDIVIDUALISES;À classer;À classer;False;regle
+9816;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+2423;FORFAIT INTERVENTION AVEC NUITEE;À classer;À classer;False;regle
+1468;;À classer;À classer;False;regle
+3309;CODE TRACEUR ACCOMPAGNEMENT;À classer;À classer;False;regle
+1955;PARTICIPATION ASSURE CONSULTATIONS ET SOINS EXTERNES (REGIME LOCAL);Soins courants;Honoraires médicaux;False;regle
+3340;FORFAIT FAUSSE COUCHE ETABLISSEMENT SANS ECHOGRAPHIE;Soins courants;Imagerie;False;regle
+4310;FRAIS EXPERTISE CONTENTIEUX MALADIE;À classer;À classer;False;regle
+3141;TELESOINS PODOLOGUES;À classer;À classer;False;regle
+1954;PARTICIPATION ASSURE CONSULTATIONS ET SOINS EXTERNES (C2S + AME);Soins courants;Honoraires médicaux;False;regle
+3319; PHARMACIE HOSPITALIERE ;Soins courants;Pharmacie;False;regle
+9867;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+3338;FORFAIT FAUSSE COUCHE VILLE SANS ÉCHOGRAPHIE;À classer;À classer;False;regle
+1973;FRANCHISE HORS TIERS PAYANT SUR TRANSPORT;Soins courants;Transport;False;regle
+3376;ACCOMPAGNEMENT CHIMIOTHERAPIE AUTRES TRAITEMENTS ANTICANCEREUX;À classer;À classer;False;regle
+3541;APPAREILS ELECTRONIQUES DE SURDITE  (CHAP 3.);Soins courants;Matériel médical;False;regle
+3558;LPP DEPAST PRIX LIMITE DE VENTE;À classer;À classer;False;regle
+9423;PREVENTION BUCCO-DENTAIRE: RADIO QUATRE CLICHES;Dentaire;Dentaire;False;regle
+1188;CONTRAT COLLECTIF   ATTEINTE DES OBJECTIFS;À classer;À classer;False;regle
+2104;SUPPLEMENT TRANSPORT PROVISOIRE (PSY/SSR);Soins courants;Transport;False;regle
+1193;TELE EXPERTISE DE NIVEAU 1;À classer;À classer;False;regle
+1427;PEC EXCEPTIONNELLE DEPASSEMENT DENTAIRE TP;Dentaire;Dentaire;False;regle
+1961;SUPPLEMENT DEROGATOIRE SG SUR ACTE PROFESSIONNEL REMBOURSABLE (CNMSS);À classer;À classer;False;regle
+6239;INDEMNITÉ MALADIE DOUBLE ACTIVITÉ  PAMC;À classer;À classer;False;regle
+1148;REMUNERATION FORFAITAIRE PAR CONSULTATION POUR LE SUIVI DES PERSONNES AGEES;Soins courants;Honoraires médicaux;False;regle
+9844;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+3402;TELESOINS PHARMACIE;Soins courants;Pharmacie;False;regle
+3410;DISPENSATION PHARMACIE A DOMICILE;Soins courants;Pharmacie;False;regle
+1459;INDEMNITE FORFAITAIRE DEPLACEMENT CD;À classer;À classer;False;regle
+3369;CODE TRACEUR DISPENSATION ADAPTEE;Soins courants;Pharmacie;False;regle
+2221;SUPPLEMENT CHAMBRE PARTICULIERE;À classer;À classer;False;regle
+6241;ALLOCATION ACCOMPAGNEMENT FIN DE VIE CESSATION ACTIVITE TEMPS PLEIN;À classer;À classer;False;regle
+6242;ALLOCATION ACCOMPAGNEMENT FIN DE VIE CESSATION ACTIVITE REDUITE;À classer;À classer;False;regle
+6112;IJ NORMALES +3MOIS;À classer;À classer;False;regle
+1425;COMPLEMENT AT 150% DENTAIRE;Dentaire;Dentaire;False;regle
+6131;IJ NORMALES POUR CURE THERMALE;À classer;À classer;False;regle
+6118;IJ PARTIELLE,  PERTE DE SALAIRE +3MOIS;À classer;À classer;False;regle
+6117;IJ PARTIELLE,  PERTE DE SALAIRE -3MOIS;À classer;À classer;False;regle
+6111;IJ NORMALES -3 MOIS;À classer;À classer;False;regle
+1957;MAJORATION HORS PARCOURS DE SOINS;À classer;À classer;False;regle
+6110;IJ NORMALES + 6MOIS;À classer;À classer;False;regle
+6116;IJ MAJOREES +3MOIS;À classer;À classer;False;regle
+1977;PARTICIPATION ASSURE HORS TIERS PAYANT TRANSMISE SANS ACTE DE REFERENCE OU TYPE DE FRANCHISES;À classer;À classer;False;regle
+6115;IJ MAJOREES -3MOIS;À classer;À classer;False;regle
+9999;VALEUR INCONNUE;À classer;À classer;False;regle
+4235;REMBT FRAIS PARKING;À classer;À classer;False;regle
+1956;PARTICIPATION ASSURE EN AMBULATOIRE;À classer;À classer;False;regle
+2234;FORFAIT D  ENTREE;À classer;À classer;False;regle
+1172;TELESURVEILLANCE : PS EFFECTUANT L'ACCOMPAGNEMENT;À classer;À classer;False;regle
+9833;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+4221;AMBULANCE AGREEE DE GARDE;Soins courants;Transport;False;regle
+2335;FORFAIT DE PANSEMENT;Soins courants;Matériel médical;False;regle
+3593;TELESURVEILLANCE : FOURNISSEUR DE LA SOLUTION;À classer;À classer;False;regle
+9849;CODES MIS A LA DISPOSITION DE LA SNCF;À classer;À classer;False;regle
+2176;DIFFERENTIEL SSR REGLEMENTAIRE;À classer;À classer;False;regle
+4132;FRAIS D  HOTEL - CURES THERMALES;À classer;À classer;False;regle
+3315;MEDICAMENTS ANTIRETROVIRAUX;À classer;À classer;False;regle
+1907;REMUNERATION DES SOINS DE PROXIMITE;À classer;À classer;False;regle
+2180;DIFFERENTIEL TARIFAIRE FIDES;À classer;À classer;False;regle
+3316;MEDICAMENTS D  EXCEPTION;À classer;À classer;False;regle
+2251;FORFAIT JOURNALIER;Hospitalisation;Séjours;False;regle
+3351;MEDICAMENT AVEC UNE AUTORISATION TEMPORAIRE D'UTILISATION;À classer;À classer;False;regle
+2120;DIFFERENTIEL TARIFAIRE CLINIQUE;À classer;À classer;False;regle
