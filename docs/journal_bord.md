@@ -60,3 +60,5 @@ Correction : volume calibré sur Open DAMIR, l'âge ne donne plus qu'un indice r
 **Ce que j'ai appris** : une hypothèse qu'on peut calculer ne doit pas être devinée ;
 le contrôle de vraisemblance détecte ce que les tests ne voient pas
 (les tests passaient tous).
+
+Exploration à l'aveugle terminée : 12 constats, dont un recouvrement GestiSanté / OptiTiers de 1,29 M€ et 53 k€ de factures non rattachables.
