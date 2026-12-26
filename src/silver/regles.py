@@ -47,3 +47,57 @@ def premiere_regle_enfreinte(df: DataFrame, regles: dict[str, Column]) -> DataFr
     for identifiant, condition in reversed(list(regles.items())):
         regle = F.when(F.coalesce(condition, F.lit(False)), F.lit(identifiant)).otherwise(regle)
     return df.withColumn("regle", regle)
+
+
+# --- Règles qui s'appuient sur les référentiels (colonnes `_ref_` de enrichissement.py) ---
+
+# Familles d'actes pour lesquelles le professionnel est obligatoire (exploration Q4)
+FAMILLES_AVEC_PROFESSIONNEL = ["HON", "IMG", "PHA", "DEN", "OPT", "AUD", "HOS"]
+
+
+def _au_niveau_acte() -> Column:
+    """Les règles sur le bénéficiaire et l'acte ne concernent pas les agrégats Mutualys."""
+    return F.col("niveau_detail") == "acte"
+
+
+def rq_l09_beneficiaire_inconnu() -> Column:
+    """RQ-L09 : le bénéficiaire est absent du référentiel (ou la clé OptiTiers sans correspondance)."""
+    return _au_niveau_acte() & F.col("_ref_benef_connu").isNull()
+
+
+def rq_l10_contrat_inconnu_ou_mal_gere() -> Column:
+    """RQ-L10 : le contrat est inconnu, ou n'est pas géré par le délégataire attendu.
+
+    OptiTiers facture le tiers payant de contrats gérés par GestiSanté.
+    """
+    attendu = F.when(F.col("source") == "MUT", "MUT").otherwise("GSA")
+    return F.col("_ref_contrat_connu").isNull() | (F.col("_ref_delegataire_du_contrat") != attendu)
+
+
+def rq_l11_beneficiaire_d_un_autre_contrat() -> Column:
+    """RQ-L11 : le bénéficiaire est rattaché à un autre contrat que celui de la ligne."""
+    return _au_niveau_acte() & (F.col("_ref_contrat_du_beneficiaire") != F.col("contrat_id"))
+
+
+def rq_l12_acte_inconnu() -> Column:
+    """RQ-L12 : l'acte est absent du référentiel ; pour Mutualys, la famille n'a pas de poste."""
+    return F.when(_au_niveau_acte(), F.col("_ref_acte_connu").isNull()).otherwise(F.col("poste").isNull())
+
+
+def rq_l13_professionnel_manquant() -> Column:
+    """RQ-L13 : le professionnel est absent ou inconnu pour une famille qui l'exige."""
+    famille = F.split(F.col("code_acte"), "_").getItem(0)
+    return (_au_niveau_acte() & famille.isin(FAMILLES_AVEC_PROFESSIONNEL)
+            & (F.col("ps_id").isNull() | F.col("_ref_ps_connu").isNull()))
+
+
+def rq_l14_hors_couverture() -> Column:
+    """RQ-L14 : un paiement P a lieu avant l'affiliation ou à partir de la radiation."""
+    avant = F.col("date_soins") < F.col("_ref_date_affiliation")
+    apres = F.col("_ref_date_radiation").isNotNull() & (F.col("date_soins") >= F.col("_ref_date_radiation"))
+    return _au_niveau_acte() & (F.col("type_mvt") == "P") & (avant | apres)
+
+
+def rq_l15_soins_avant_naissance() -> Column:
+    """RQ-L15 (alerte) : la date de soins est antérieure à l'année de naissance du bénéficiaire."""
+    return _au_niveau_acte() & (F.year("date_soins") < F.col("_ref_annee_naissance"))
