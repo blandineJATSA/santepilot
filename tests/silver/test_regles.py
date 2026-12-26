@@ -56,6 +56,8 @@ def test_rq_l07_tolere_un_centime_seulement(spark):
         ("un_centime_d_arrondi", D("100.00"), D("70.00"), D("30.01"), False),
         ("deux_centimes", D("100.00"), D("70.00"), D("30.02"), True),
         ("reste_a_charge_patient", D("10.00"), D("7.00"), D("2.00"), False),
+        ("regularisation_normale", D("-100.00"), D("-70.00"), D("-20.00"), False),
+        ("regularisation_sur_remboursee", D("-100.00"), D("-70.00"), D("-30.02"), True),
     ], "cas string, frais_reels decimal(12,2), montant_ro decimal(12,2), montant_rc decimal(12,2), attendu boolean")
     assert ecarts(lignes, rq_l07_remboursement_superieur_aux_frais()) == []
 

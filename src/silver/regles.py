@@ -25,8 +25,11 @@ def rq_l06_soins_hors_periode(debut: str = DEBUT_PERIODE, fin: str = FIN_PERIODE
 
 
 def rq_l07_remboursement_superieur_aux_frais(tolerance: Decimal = TOLERANCE_ARRONDI) -> Column:
-    """RQ-L07 : RO + RC dépasse les frais réels de plus que la tolérance d'arrondi."""
-    ecart = F.col("montant_ro") + F.col("montant_rc") - F.col("frais_reels")
+    """RQ-L07 : RO + RC dépasse les frais réels de plus que la tolérance d'arrondi.
+
+    Comparaison en valeur absolue : une régularisation R a des montants négatifs.
+    """
+    ecart = F.abs(F.col("montant_ro") + F.col("montant_rc")) - F.abs(F.col("frais_reels"))
     return ecart > F.lit(tolerance)
 
 
