@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # 02 — Silver : format commun et contrôles qualité
 # MAGIC
@@ -10,6 +14,11 @@
 # MAGIC | **Spécification** | `docs/05_specification_silver.md` |
 # MAGIC
 # MAGIC Ce notebook doit être exécuté depuis le **dossier Git** du dépôt, pour que `src` soit importable.
+
+# COMMAND ----------
+
+# MAGIC %load_ext autoreload
+# MAGIC %autoreload 2
 
 # COMMAND ----------
 
@@ -152,8 +161,45 @@ display(spark.sql(f"""
 
 # COMMAND ----------
 
+display(spark.sql(f"""
+    WITH bloquees AS (
+        SELECT DISTINCT concat(get_json_object(contenu, '$.NUM_DECOMPTE'), '|',
+                               get_json_object(contenu, '$.CODE_ACTE')) AS cle
+        FROM {SILVER}.quarantaine WHERE regle = 'RQ-F01'
+    ),
+    non_detectees AS (
+        SELECT v.type_anomalie, v.cle
+        FROM {BRONZE}.verite_anomalies v
+        WHERE v.type_anomalie IN ('DOUBLON', 'DATE_SOINS_APRES_PAIEMENT')
+          AND NOT EXISTS (SELECT 1 FROM {SILVER}.quarantaine q
+                          WHERE q.cle = v.cle AND q.regle IN ('RQ-L03', 'RQ-L05'))
+    )
+    SELECT n.type_anomalie, COUNT(*) AS non_detectees,
+           COUNT(b.cle) AS dans_le_fichier_bloque
+    FROM non_detectees n LEFT JOIN bloquees b ON n.cle = b.cle
+    GROUP BY n.type_anomalie
+"""))
+
+# COMMAND ----------
+
 # MAGIC %md
-# MAGIC **Constat** : _à compléter (lignes publiées et écartées par règle, comparaison aux valeurs
-# MAGIC de contrôle, taux de détection et explication des écarts)._
+# MAGIC ## Constat
 # MAGIC
-# MAGIC **Décision** : _à compléter._
+# MAGIC - **Conservation vérifiée** : 1 751 657 lignes reçues = 1 686 052 publiées + 65 605 en quarantaine.
+# MAGIC   Aucune ligne n'est perdue ni dupliquée.
+# MAGIC - **Valeurs de contrôle conformes à l'exploration** (notebook 02) : colonne renommée (1 fichier,
+# MAGIC   37 190 lignes), doublons (3 996), soins après paiement (2 658), orphelins OPT (779 lignes,
+# MAGIC   169 bénéficiaires), hors couverture (238 GSA + 50 OPT), recouvrement GSA/OPT (18 392),
+# MAGIC   factures rejetées (2 302), livraison MUT T3 2024 à 118 jours.
+# MAGIC - **Détection apparente de 97 %, réelle de 100 %** : les 122 doublons et 71 dates non détectés
+# MAGIC   sont tous dans le fichier bloqué par RQ-F01. Ils sont en quarantaine avec leur fichier,
+# MAGIC   ce qui est le comportement attendu.
+# MAGIC - **Bug trouvé grâce au déploiement** : la première exécution rejetait 558 régularisations
+# MAGIC   par RQ-L07. Les montants d'une régularisation sont négatifs, ce qui inversait l'inégalité.
+# MAGIC   Correction : comparaison en valeur absolue (commit 65a45e3), avec deux cas de test ajoutés.
+# MAGIC - **Piège rencontré** : après le Pull, le notebook exécutait encore l'ancienne version du
+# MAGIC   module gardée en mémoire. Solution : `%autoreload 2` en tête de notebook.
+# MAGIC
+# MAGIC ## Décision
+# MAGIC
+# MAGIC Les tables silver sont validées. Étape suivante : la couche gold.
