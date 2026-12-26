@@ -101,3 +101,48 @@ def rq_l14_hors_couverture() -> Column:
 def rq_l15_soins_avant_naissance() -> Column:
     """RQ-L15 (alerte) : la date de soins est antérieure à l'année de naissance du bénéficiaire."""
     return _au_niveau_acte() & (F.year("date_soins") < F.col("_ref_annee_naissance"))
+
+
+# --- Règles de traduction et catalogues -------------------------------------------------------
+
+def rq_l01_conversion_impossible() -> Column:
+    """RQ-L01 : une date, une quantité ou un montant n'a pas pu être converti (voir traduction.py)."""
+    return F.col("conversion_ko")
+
+
+def rq_l02_valeur_non_permise() -> Column:
+    """RQ-L02 : une valeur codée n'est pas dans la liste permise (type de mouvement, sexe)."""
+    type_invalide = ~F.col("type_mvt").isin("P", "R")
+    sexe_invalide = F.col("sexe").isNotNull() & ~F.col("sexe").isin("F", "M")
+    return type_invalide | sexe_invalide
+
+
+def rq_l16_tranche_age_inconnue() -> Column:
+    """RQ-L16 (alerte) : la tranche d'âge transmise par Mutualys est vide."""
+    return F.col("tranche_age") == "inconnu"
+
+
+def regles_de_rejet() -> dict[str, Column]:
+    """Règles de rejet, dans l'ordre du catalogue : la première enfreinte donne le motif."""
+    return {
+        "RQ-L01": rq_l01_conversion_impossible(),
+        "RQ-L02": rq_l02_valeur_non_permise(),
+        "RQ-L05": rq_l05_soins_apres_paiement(),
+        "RQ-L06": rq_l06_soins_hors_periode(),
+        "RQ-L07": rq_l07_remboursement_superieur_aux_frais(),
+        "RQ-L08": rq_l08_signe_incoherent(),
+        "RQ-L09": rq_l09_beneficiaire_inconnu(),
+        "RQ-L10": rq_l10_contrat_inconnu_ou_mal_gere(),
+        "RQ-L11": rq_l11_beneficiaire_d_un_autre_contrat(),
+        "RQ-L12": rq_l12_acte_inconnu(),
+        "RQ-L13": rq_l13_professionnel_manquant(),
+        "RQ-L14": rq_l14_hors_couverture(),
+    }
+
+
+def regles_d_alerte() -> dict[str, Column]:
+    """Règles d'alerte : la ligne est conservée, mais signalée (une ligne peut avoir plusieurs alertes)."""
+    return {
+        "RQ-L15": rq_l15_soins_avant_naissance(),
+        "RQ-L16": rq_l16_tranche_age_inconnue(),
+    }

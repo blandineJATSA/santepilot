@@ -6,12 +6,29 @@ from decimal import Decimal
 
 from pyspark.sql import functions as F
 
-from src.silver.regles import (premiere_regle_enfreinte, rq_l05_soins_apres_paiement,
+from src.silver.regles import (premiere_regle_enfreinte, rq_l01_conversion_impossible,
+                               rq_l02_valeur_non_permise, rq_l05_soins_apres_paiement,
                                rq_l06_soins_hors_periode, rq_l07_remboursement_superieur_aux_frais,
                                rq_l08_signe_incoherent)
 from tests.silver.outils import creer_df, ecarts
 
 D = Decimal  # écriture plus courte des montants
+
+
+def test_rq_l01_conversion_impossible(spark):
+    lignes = creer_df(spark, [("convertie", False, False), ("echec", True, True)],
+                      "cas string, conversion_ko boolean, attendu boolean")
+    assert ecarts(lignes, rq_l01_conversion_impossible()) == []
+
+
+def test_rq_l02_valeurs_permises(spark):
+    lignes = creer_df(spark, [
+        ("paiement", "P", None, False),
+        ("regularisation", "R", "F", False),
+        ("type_inconnu", "X", None, True),
+        ("sexe_inconnu", "P", "Z", True),
+    ], "cas string, type_mvt string, sexe string, attendu boolean")
+    assert ecarts(lignes, rq_l02_valeur_non_permise()) == []
 
 
 def test_rq_l05_soins_apres_paiement(spark):
